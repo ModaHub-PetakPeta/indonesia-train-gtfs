@@ -6,19 +6,27 @@ Timetables, stations and track geometry for metro, light rail, commuter rail and
 
 ## Feeds
 
-| Feed | Routes | Stations | Weekday trips | Sunday trips | Fares | Download |
-|---|--:|--:|--:|--:|---|---|
-| [MRT Jakarta](feeds/mrt-jakarta/) | 1 | 13 | 285 | 219 | Yes | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/mrt-jakarta.zip) |
-| [LRT Jakarta](feeds/lrt-jakarta/) | 1 | 9 | 167 | 167 | Yes | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/lrt-jakarta.zip) |
-| [LRT Jabodebek](feeds/lrt-jabodebek/) | 2 | 18 | 430 | 270 | Yes | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/lrt-jabodebek.zip) |
-| [LRT South Sumatra (Palembang)](feeds/lrt-palembang/) | 1 | 13 | 94 | 94 | Yes | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/lrt-palembang.zip) |
-| [KRL Commuter Line Greater Jakarta](feeds/krl-jabodetabek/) | 6 | 84 | 1,168 | 1,144 | No | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/krl-jabodetabek.zip) |
-| [Java intercity and local trains](feeds/ka-jawa/) | 100 | 259 | 516 | 516 | No | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-jawa.zip) |
-| [Soekarno-Hatta Airport Train](feeds/ka-bandara-soekarno-hatta/) | 1 | 8 | 64 | 64 | No | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-bandara-soekarno-hatta.zip) |
-| [Sumatra trains](feeds/ka-sumatera/) | 16 | 108 | 110 | 110 | No | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-sumatera.zip) |
-| [South Sulawesi trains (Makassar-Parepare)](feeds/ka-sulawesi-selatan/) | 2 | 14 | 6 | 6 | Yes | [zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-sulawesi-selatan.zip) |
+| Feed | Routes | Stations | Weekday trips | Sunday trips | Fares |
+|---|--:|--:|--:|--:|---|
+| [MRT Jakarta](feeds/mrt-jakarta/) | 1 | 13 | 285 | 219 | Yes |
+| [LRT Jakarta](feeds/lrt-jakarta/) | 1 | 9 | 167 | 167 | Yes |
+| [LRT Jabodebek](feeds/lrt-jabodebek/) | 2 | 18 | 430 | 270 | Yes |
+| [LRT South Sumatra (Palembang)](feeds/lrt-palembang/) | 1 | 13 | 94 | 94 | Yes |
+| [KRL Commuter Line Greater Jakarta](feeds/krl-jabodetabek/) | 6 | 84 | 1,168 | 1,144 | No |
+| [Java intercity and local trains](feeds/ka-jawa/) | 100 | 259 | 516 | 516 | No |
+| [Soekarno-Hatta Airport Train](feeds/ka-bandara-soekarno-hatta/) | 1 | 8 | 64 | 64 | No |
+| [Sumatra trains](feeds/ka-sumatera/) | 16 | 108 | 110 | 110 | No |
+| [South Sulawesi trains (Makassar-Parepare)](feeds/ka-sulawesi-selatan/) | 2 | 14 | 6 | 6 | Yes |
 
-Trips are counted one way. Open a feed to see its routes, files and sources.
+Trips are counted one way. Open a feed to see its routes, files and sources. All zips are in [Releases](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest).
+
+## Support this project
+
+ModaHub by PetakPeta collects and checks this data and shares it for free. If it helps you, you can support the work:
+
+- [Ko-fi](https://ko-fi.com/petakpeta)
+- [Saweria](https://saweria.co/petakpeta)
+- [Mayar](https://mayar.gg/petakpeta)
 
 ## How to use
 
