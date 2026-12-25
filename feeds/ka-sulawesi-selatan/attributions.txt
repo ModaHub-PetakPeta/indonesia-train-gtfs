@@ -1,0 +1,5 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+SUMBER_1,,Wikimedia Commons: Transit Network Map of Makassar 2026-04-20 (CC BY 4.0) [jam berangkat dari Mandai 07.30 dan 12.35],1,0,0,https://commons.wikimedia.org/wiki/File:Transit_Network_Map_of_Makassar.pdf
+SUMBER_2,,Wikipedia: Kereta api Andalan Celebes dan Lontara (CC BY-SA 4.0) [pola layanan dan waktu tempuh],1,0,0,https://id.wikipedia.org/wiki/Kereta_api_Andalan_Celebes_dan_Lontara
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

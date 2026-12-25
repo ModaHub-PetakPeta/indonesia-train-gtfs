@@ -1,0 +1,6 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+JADWAL,,"MRT Jakarta: jadwal keberangkatan resmi [jam berangkat tiap stasiun, hari biasa dan libur; dicocokkan 21 Des 2026]",0,1,0,https://jakartamrt.co.id/jadwal-keberangkatan
+UPD20261021_0,MRT-M1,Transport for Jakarta (FDTJ): Peta Integrasi Transportasi Umum Jakarta 2026-08c [nama hak penamaan stasiun],1,0,0,https://transportforjakarta.or.id/wp-content/uploads/2026/09/2026-08c-Peta-Integrasi-Jakarta-FDTJ-Web-3.pdf
+UPD20261021_1,MRT-M1,ANTARA: Visa Indonesia pegang hak penamaan stasiun MRT Blok A,1,0,0,https://www.antaranews.com/berita/5688779/visa-indonesia-pegang-hak-penamaan-stasiun-mrt-blok-a
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

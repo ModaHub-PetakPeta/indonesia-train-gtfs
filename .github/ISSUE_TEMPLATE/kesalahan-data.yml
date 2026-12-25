@@ -1,0 +1,32 @@
+name: Kesalahan data / Data error
+description: Laporkan jam, stasiun, rute, atau tarif yang salah
+title: "[Data] "
+body:
+  - type: dropdown
+    id: feed
+    attributes:
+      label: Feed
+      options:
+        - MRT Jakarta
+        - LRT Jakarta
+        - LRT Jabodebek
+        - LRT Sumatera Selatan (Palembang)
+        - KRL Commuter Line Jabodetabek
+        - KA jarak jauh dan KA lokal Jawa
+        - KA Bandara Soekarno-Hatta
+        - KA Sumatera
+        - KA Sulawesi Selatan (Makassar-Parepare)
+    validations:
+      required: true
+  - type: textarea
+    id: salah
+    attributes:
+      label: Apa yang salah? / What is wrong?
+      description: Sebutkan stasiun, nomor KA, atau rute, lalu tulis data yang benar.
+    validations:
+      required: true
+  - type: input
+    id: sumber
+    attributes:
+      label: Sumber data yang benar / Source
+      description: Tautan jadwal resmi atau pengumuman operator, kalau ada.

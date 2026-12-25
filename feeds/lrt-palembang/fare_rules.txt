@@ -1,0 +1,4 @@
+fare_id,route_id,origin_id,destination_id
+FARE_lrt_sumsel,LRTS_lrt_sumsel_1,kota,kota
+FARE_lrt_sumsel_bandara,LRTS_lrt_sumsel_1,bandara,kota
+FARE_lrt_sumsel_bandara,LRTS_lrt_sumsel_1,kota,bandara

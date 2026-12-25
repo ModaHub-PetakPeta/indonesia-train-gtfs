@@ -1,0 +1,109 @@
+stop_id,stop_name,stop_lat,stop_lon,location_type
+KA_SUM_4,Stasiun Peninjawan,-3.880233,104.376192,0
+KA_SUM_5,Stasiun Baturaja,-4.128236,104.161175,0
+KA_SUM_6,Stasiun Martapura,-4.316841,104.346485,0
+KA_SUM_7,Stasiun Waytuba,-4.378064,104.409424,0
+KA_SUM_8,Stasiun Blambangan Umpu,-4.498632,104.520679,0
+KA_SUM_9,Stasiun Negeri Agung,-4.572451,104.605948,0
+KA_SUM_10,Stasiun Tulungbuyut,-4.626193,104.665733,0
+KA_SUM_11,Stasiun Negara Ratu,-4.657096,104.73824,0
+KA_SUM_12,Stasiun Ketapang,-4.717728,104.798559,0
+KA_SUM_13,Stasiun Kotabumi,-4.822118,104.88161,0
+KA_SUM_14,Stasiun Sulusuban,-4.945933,105.083049,0
+KA_SUM_15,Stasiun Haji Pemanggilan,-5.00228,105.107023,0
+KA_SUM_16,Stasiun Bekri,-5.072817,105.136248,0
+KA_SUM_17,Stasiun Tegineneng,-5.202827,105.172039,0
+KA_SUM_18,Stasiun Rejosari,-5.294264,105.187788,0
+KA_SUM_19,Stasiun Labuhanratu,-5.372561,105.252475,0
+KA_SUM_20,Stasiun Tanjungkarang,-5.409693,105.259904,0
+KA_SUM_33,Stasiun Giham,-4.420530,104.494426,0
+KA_SUM_41,Stasiun Kertapati,-3.016926,104.75115,0
+KA_SUM_42,Stasiun Kramasan,-3.048679,104.737914,0
+KA_SUM_43,Stasiun Simpang,-3.10471,104.699269,0
+KA_SUM_44,Stasiun Payakabung,-3.1994,104.604981,0
+KA_SUM_49,Stasiun Prabumulih,-3.432991,104.241042,0
+KA_SUM_52,Stasiun Belimbing Pendopo,-3.443308,103.975871,0
+KA_SUM_53,Stasiun Gunung Megang,-3.454127,103.866806,0
+KA_SUM_54,Stasiun Penanggiran,-3.481867,103.813051,0
+KA_SUM_57,Stasiun Muara Enim,-3.652462,103.776054,0
+KA_SUM_58,Stasiun Muara Lawai,-3.657181,103.732826,0
+KA_SUM_62,Stasiun Lahat,-3.789473,103.537213,0
+KA_SUM_63,Stasiun Bungamas,-3.70328,103.368132,0
+KA_SUM_64,Stasiun Sukaraja,-3.663414,103.272064,0
+KA_SUM_65,Stasiun Saung Naga,-3.626045,103.18936,0
+KA_SUM_66,Stasiun Tebing Tinggi,-3.584648,103.08143,0
+KA_SUM_67,Stasiun Muara Saling,-3.432648,103.041468,0
+KA_SUM_68,Stasiun Kota Padang,-3.426034,102.967081,0
+KA_SUM_69,Stasiun Lubuklinggau,-3.293434,102.864345,0
+KA_SUM_70,Stasiun Medan,3.591038,98.679842,0
+KA_SUM_72,Stasiun Binjai,3.60979,98.497928,0
+KA_SUM_73,Stasiun Kuala Bingai,3.707918,98.428888,0
+KA_SUM_74,Stasiun Kualanamu,3.633916,98.8774,0
+KA_SUM_76,Stasiun Batang Kuis,3.610243,98.800419,0
+KA_SUM_77,Stasiun Bandar Khalipah,3.593972,98.756547,0
+KA_SUM_85,Stasiun Araskabu,3.613985,98.84718,0
+KA_SUM_86,Stasiun Lubuk Pakam,3.564026,98.878628,0
+KA_SUM_87,Stasiun Perbaungan,3.566841,98.95153,0
+KA_SUM_88,Stasiun Lidahtanah,3.56286,99.014678,0
+KA_SUM_89,Stasiun Teluk Mengkudu,3.530437,99.090887,0
+KA_SUM_90,Stasiun Rampah,3.485410,99.138728,0
+KA_SUM_91,Stasiun Tebing Tinggi,3.326318,99.168271,0
+KA_SUM_92,Stasiun Baja Linggei,3.167308,99.110873,0
+KA_SUM_93,Stasiun Dolok Merangir,3.117156,99.116958,0
+KA_SUM_94,Stasiun Siantar,2.959333,99.062251,0
+KA_SUM_98,Stasiun Tebing Tinggi,3.328039,99.168895,0
+KA_SUM_107,Stasiun Bandar Tinggi,3.284488,99.303741,0
+KA_SUM_108,Stasiun Perlanaan,3.175644,99.365230,0
+KA_SUM_109,Stasiun Lima Puluh,3.173603,99.412971,0
+KA_SUM_110,Stasiun Sei Bejangkar,3.106401,99.556510,0
+KA_SUM_111,Stasiun Kisaran,2.986319,99.620253,0
+KA_SUM_112,Stasiun Tanjungbalai,2.970502,99.799987,0
+KA_SUM_119,Stasiun Tebing Tinggi,3.328006,99.168995,0
+KA_SUM_120,Stasiun Pulau Raja,2.697139,99.616927,0
+KA_SUM_121,Stasiun Mambang Muda,2.564836,99.651177,0
+KA_SUM_122,Stasiun Pamingke,2.376883,99.76118,0
+KA_SUM_123,Stasiun Padang Halaban,2.314495,99.820308,0
+KA_SUM_124,Stasiun Marbau,2.260454,99.82089,0
+KA_SUM_125,Stasiun Rantau Prapat,2.113465,99.821793,0
+KA_SUM_133,Stasiun Laut Tador,3.281779,99.255574,0
+KA_SUM_135,Stasiun Tanjung Gading,3.311497,99.348948,0
+KA_SUM_136,Stasiun Lalang,3.369646,99.424579,0
+KA_SUM_141,Stasiun Pauh Lima,-0.938330,100.435083,0
+KA_SUM_142,Stasiun Kampung Juar,-0.965419,100.412380,0
+KA_SUM_143,Stasiun Padang,-0.941320,100.373604,0
+KA_SUM_144,Stasiun Alai,-0.92542,100.365744,0
+KA_SUM_145,Stasiun Air Tawar,-0.90039,100.350966,0
+KA_SUM_146,Stasiun Tabing,-0.866323,100.342103,0
+KA_SUM_147,Stasiun Lubuk Buaya,-0.83368,100.327716,0
+KA_SUM_149,Stasiun Pasar Usang,-0.73603,100.310414,0
+KA_SUM_150,Stasiun Lubuk Alung,-0.678023,100.288988,0
+KA_SUM_151,Stasiun Pauh Kambar,-0.651210,100.219153,0
+KA_SUM_152,Stasiun Kurai Taji,-0.632790,100.169810,0
+KA_SUM_153,Stasiun Cimparuh,-0.631314,100.139360,0
+KA_SUM_154,Stasiun Pariaman,-0.626614,100.116407,0
+KA_SUM_155,Stasiun Naras,-0.570661,100.097697,0
+KA_SUM_163,Stasiun Duku,-0.787264,100.316928,0
+KA_SUM_172,Stasiun Sicincin,-0.565959,100.27802,0
+KA_SUM_173,Stasiun Kayu Tanam,-0.547838,100.331207,0
+KA_SUM_178,Stasiun Pulau Aie,-0.960467,100.36631,0
+KA_SUM_179,Stasiun Tarandam,-0.950783,100.368406,0
+KA_SUM_182,Stasiun Bandara Internasional Minangkabau,-0.78332,100.286582,0
+KA_SUM_G26_besitang,Stasiun Besitang,4.0320746,98.1884666,
+KA_SUM_G26_pangkalanbrandan,Stasiun Pangkalan Brandan,4.0230260,98.2899417,
+KA_SUM_G26_gebang,Stasiun Gebang,3.9662287,98.3624077,
+KA_SUM_G26_tanjungpura,Stasiun Tanjung Pura,3.9137346,98.4187736,
+KA_SUM_G26_tanjungselamat,Stasiun Tanjung Selamat,3.8335721,98.3337983,
+KA_SUM_G26_stabat,Stasiun Stabat,3.7657904,98.3810321,
+KA_SUM_G26_kutablang,Stasiun Kutablang,5.2111057,96.8435748,
+KA_SUM_G26_geurogok,Stasiun Geurogok,5.2285661,96.8791127,
+KA_SUM_G26_kruengmane,Stasiun Kruengmane,5.2512429,96.9226121,
+KA_SUM_G26_bungkaih,Stasiun Bungkaih,5.2598252,96.9651393,
+KA_SUM_G26_kruenggeukueh,Stasiun Kruenggeukueh,5.2436902,97.0206848,
+KA_SUM_G26_muarasatu,Stasiun Muara Satu,5.2102137,97.0766109,
+KA_SUM_G26_pagergunung,Stasiun Pagergunung,-3.6874208,104.3171960,
+KA_SUM_G26_metur,Stasiun Metur,-3.7906650,104.3450049,
+KA_SUM_G26_lubukbatang,Stasiun Lubuk Batang,-4.0577358,104.2174240,
+KA_SUM_G26_tanjungrambang,Stasiun Tanjungrambang,-3.5439546,104.2619542,
+KA_SUM_G26_kalibalangan,Stasiun Kalibalangan,-4.8665025,104.9727132,
+KA_SUM_G26_bahlias,Stasiun Bahlias,3.2016303,99.3404706,
+KA_SUM_G26_telukdalam,Stasiun Teluk Dalam,2.8275487,99.6263256,

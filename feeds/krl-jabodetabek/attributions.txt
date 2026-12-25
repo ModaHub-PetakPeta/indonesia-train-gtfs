@@ -1,0 +1,5 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+SK_DJKA,,"Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 116 Tahun 2026 tentang GAPEKA 2026 Jawa [perjalanan, urutan stasiun henti, jam di titik waktu]",0,0,1,https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20116%20TAHUN%202026%20GAPEKA%20JAWA.pdf
+KCI,,KAI Commuter: Jadwal Commuter Line Jabodetabek sesuai GAPEKA 2026 [henti Jatake KA 1607 dan 1615 yang di SK tertulis lewat],0,1,0,https://kci.id/layanan/info-pelanggan/jadwal
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

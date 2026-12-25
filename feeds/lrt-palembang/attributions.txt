@@ -1,0 +1,5 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+ATTR_0,LRTS_lrt_sumsel_1,"LRT Sumsel (BPKARSS, Kemenhub): Jadwal Perjalanan LRT Sumsel per 1 Januari 2026 [jam 94 perjalanan di 13 stasiun]",0,1,1,https://drive.google.com/file/d/1V076qJiyYE3zHRpZuHh_-OBBsOzjvD2x/view
+ATTR_1,LRTS_lrt_sumsel_1,"LRT Sumsel (BPKARSS, Kemenhub): Tarif dan Pembayaran [Rp5.000 DJKA-Asrama Haji, Rp10.000 ke/dari Bandara]",0,1,1,https://lrtsumsel.com/pricing
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

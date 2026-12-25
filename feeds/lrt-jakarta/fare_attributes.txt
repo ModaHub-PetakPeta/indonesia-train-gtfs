@@ -1,0 +1,2 @@
+fare_id,price,currency_type,payment_method,transfers,transfer_duration,agency_id
+FARE_LJ_5000,5000,IDR,1,0,,LRT_JKT

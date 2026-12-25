@@ -1,0 +1,6 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+SK_117,,"Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 117 Tahun 2026 tentang GAPEKA 2026 Sumatera Bagian Utara [perjalanan, urutan stasiun henti, jam datang dan berangkat]",0,0,1,https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20117%20TAHUN%202026%20GAPEKA%20SUMBAGUT.pdf
+SK_118,,"Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 118 Tahun 2026 tentang GAPEKA 2026 Sumatera Bagian Barat [perjalanan, urutan stasiun henti, jam datang dan berangkat]",0,0,1,https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20118%20TAHUN%202026%20GAPEKA%20SUMBAGBAR.pdf
+SK_119,,"Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 119 Tahun 2026 tentang GAPEKA 2026 Sumatera Bagian Selatan [perjalanan, urutan stasiun henti, jam datang dan berangkat]",0,0,1,https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20119%20TAHUN%202026%20GAPEKA%20SUMBAGSEL.pdf
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

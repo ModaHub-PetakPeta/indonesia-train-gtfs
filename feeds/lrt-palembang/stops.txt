@@ -1,0 +1,14 @@
+stop_id,stop_name,stop_desc,stop_lat,stop_lon,location_type,zone_id
+LRTS_8072001339,DJKA,posisi: OSM,-3.031545,104.790224,0,kota
+LRTS_8072002037,Jakabaring,posisi: OSM,-3.023142,104.784626,0,kota
+LRTS_8072001338,Polresta,posisi: OSM,-3.005071,104.772492,0,kota
+LRTS_8072002035,Ampera,posisi: OSM,-2.989007,104.76198,0,kota
+LRTS_8072001335,Cinde,posisi: OSM,-2.980734,104.756126,0,kota
+LRTS_8072001226,Dishub,posisi: OSM,-2.978502,104.748942,0,kota
+LRTS_8072002034,Bumi Sriwijaya,posisi: OSM,-2.977104,104.744943,0,kota
+LRTS_8072002132,Demang,posisi: OSM,-2.964450,104.735788,0,kota
+LRTS_8072001918,Garuda Dempo,posisi: OSM,-2.956305,104.735803,0,kota
+LRTS_8072001334,RSUD,posisi: OSM,-2.947703,104.73245,0,kota
+LRTS_8072001125,Punti Kayu,posisi: OSM,-2.940533,104.723994,0,kota
+LRTS_8072002130,Asrama Haji,posisi: OSM,-2.919633,104.711768,0,kota
+LRTS_8068427185,Bandara,posisi: OSM,-2.894149,104.705964,0,bandara

@@ -1,0 +1,87 @@
+stop_id,stop_name,stop_lat,stop_lon,stop_desc,location_type,wheelchair_boarding,zone_id,stop_code,parent_station,stop_url
+MRT1,Lebak Bulus Bank Syariah Indonesia,-6.28928329,106.77494643,Stasiun Layang (Elevated),0,1,MRT1,,OSM_STATION_MRT1,
+MRT2,Fatmawati Indomaret,-6.2924498,106.7924644,Stasiun Layang (Elevated),0,1,MRT2,,OSM_STATION_MRT2,
+MRT3,Cipete Raya TUKU,-6.278348422988545,106.7973084,Stasiun Layang (Elevated),0,1,MRT3,,OSM_STATION_MRT3,
+MRT4,Haji Nawi,-6.2667037,106.7973160,Stasiun Layang (Elevated),0,1,MRT4,,OSM_STATION_MRT4,
+MRT5,Blok A Visa,-6.25580269,106.79715728,Stasiun Layang (Elevated),0,1,MRT5,,OSM_STATION_MRT5,
+MRT6,Blok M BCA,-6.24442255,106.79812435,Stasiun Layang (Elevated),0,1,MRT6,,OSM_STATION_MRT6,
+MRT7,ASEAN,-6.2387706,106.79844675,Stasiun Layang (Elevated),0,1,MRT7,,OSM_STATION_MRT7,
+MRT8,Senayan Mastercard,-6.22673345,106.8024896,Stasiun Bawah Tanah (Underground),0,1,MRT8,,OSM_STATION_MRT8,
+MRT9,Istora Mandiri,-6.2223984,106.8086027,Stasiun Bawah Tanah (Underground),0,1,MRT9,,OSM_STATION_MRT9,
+MRT10,Bendungan Hilir,-6.21500107,106.81795793,Stasiun Bawah Tanah (Underground),0,1,MRT10,,OSM_STATION_MRT10,
+MRT11,Setiabudi Astra,-6.2090566,106.8217061,Stasiun Bawah Tanah (Underground),0,1,MRT11,,OSM_STATION_MRT11,
+MRT12,Dukuh Atas BNI,-6.2007941,106.822787,Stasiun Bawah Tanah (Underground),0,1,MRT12,,OSM_STATION_MRT12,
+MRT13,Bundaran HI Bank Jakarta,-6.191860701354543,106.82300540,Stasiun Bawah Tanah (Underground),0,1,MRT13,,OSM_STATION_MRT13,
+OSM_STATION_MRT1,Lebak Bulus Bank Syariah Indonesia,-6.2892744,106.7749355,Station point from OpenStreetMap node 6577753463.,1,1,,OSM:6577753463,,https://www.openstreetmap.org/node/6577753463
+OSM_STATION_MRT2,Fatmawati Indomaret,-6.2924511,106.7924644,Station point from OpenStreetMap node 6577753462.,1,0,,OSM:6577753462,,https://www.openstreetmap.org/node/6577753462
+OSM_STATION_MRT3,Cipete Raya TUKU,-6.2783596,106.7973159,Station point from OpenStreetMap node 6196107729.,1,0,,OSM:6196107729,,https://www.openstreetmap.org/node/6196107729
+OSM_STATION_MRT4,Haji Nawi,-6.2666947,106.7973262,Station point from OpenStreetMap node 6196107728.,1,0,,OSM:6196107728,,https://www.openstreetmap.org/node/6196107728
+OSM_STATION_MRT5,Blok A Visa,-6.2557793,106.7971403,Station point from OpenStreetMap node 6196107727.,1,0,,OSM:6196107727,,https://www.openstreetmap.org/node/6196107727
+OSM_STATION_MRT6,Blok M BCA,-6.2444643,106.7981332,Station point from OpenStreetMap node 6196107726.,1,0,,OSM:6196107726,,https://www.openstreetmap.org/node/6196107726
+OSM_STATION_MRT7,ASEAN,-6.2387737,106.7984457,Station point from OpenStreetMap node 4695686975.,1,0,,OSM:4695686975,,https://www.openstreetmap.org/node/4695686975
+OSM_STATION_MRT8,Senayan Mastercard,-6.2267337,106.8024926,Station point from OpenStreetMap node 6196107724.,1,0,,OSM:6196107724,,https://www.openstreetmap.org/node/6196107724
+OSM_STATION_MRT9,Istora Mandiri,-6.22239,106.8086229,Station point from OpenStreetMap node 6196107723.,1,0,,OSM:6196107723,,https://www.openstreetmap.org/node/6196107723
+OSM_STATION_MRT10,Bendungan Hilir,-6.2150263,106.8179484,Station point from OpenStreetMap node 6196107722.,1,0,,OSM:6196107722,,https://www.openstreetmap.org/node/6196107722
+OSM_STATION_MRT11,Setiabudi Astra,-6.2090648,106.8216945,Station point from OpenStreetMap node 6196107721.,1,0,,OSM:6196107721,,https://www.openstreetmap.org/node/6196107721
+OSM_STATION_MRT12,Dukuh Atas BNI,-6.2007957,106.822788,Station point from OpenStreetMap node 6196107720.,1,0,,OSM:6196107720,,https://www.openstreetmap.org/node/6196107720
+OSM_STATION_MRT13,Bundaran HI Bank Jakarta,-6.1918644,106.8230084,Station point from OpenStreetMap node 6196107719.,1,0,,OSM:6196107719,,https://www.openstreetmap.org/node/6196107719
+OSM_ENTRANCE_4908429960,Pintu masuk · Blok A Visa,-6.2561489,106.7972098,OpenStreetMap subway_entrance; node 4908429960,2,0,,OSM:4908429960,OSM_STATION_MRT5,https://www.openstreetmap.org/node/4908429960
+OSM_ENTRANCE_4908434444,Pintu C – Senayan Mastercard,-6.2270679,106.802465,OpenStreetMap subway_entrance; node 4908434444; ref=C; name=Stasiun Senayan,2,2,,OSM:4908434444,OSM_STATION_MRT8,https://www.openstreetmap.org/node/4908434444
+OSM_ENTRANCE_5909160192,Pintu E – Dukuh Atas BNI,-6.2004845,106.8229039,OpenStreetMap subway_entrance; node 5909160192; ref=E,2,2,,OSM:5909160192,OSM_STATION_MRT12,https://www.openstreetmap.org/node/5909160192
+OSM_ENTRANCE_5909160193,Pintu D – Dukuh Atas BNI,-6.2018529,106.822665,OpenStreetMap subway_entrance; node 5909160193; ref=D,2,2,,OSM:5909160193,OSM_STATION_MRT12,https://www.openstreetmap.org/node/5909160193
+OSM_ENTRANCE_9676624767,Pintu B – Setiabudi Astra,-6.2088453,106.8215016,OpenStreetMap subway_entrance; node 9676624767; ref=B,2,2,,OSM:9676624767,OSM_STATION_MRT11,https://www.openstreetmap.org/node/9676624767
+OSM_ENTRANCE_9811053911,Pintu B – ASEAN,-6.2381814,106.7986165,OpenStreetMap subway_entrance; node 9811053911,2,0,,OSM:9811053911,OSM_STATION_MRT7,https://www.openstreetmap.org/node/9811053911
+OSM_ENTRANCE_9811053912,Pintu C – ASEAN,-6.2387011,106.7986206,OpenStreetMap subway_entrance; node 9811053912,2,0,,OSM:9811053912,OSM_STATION_MRT7,https://www.openstreetmap.org/node/9811053912
+OSM_ENTRANCE_9811053913,Pintu A – ASEAN,-6.2384058,106.7983319,OpenStreetMap subway_entrance; node 9811053913,2,0,,OSM:9811053913,OSM_STATION_MRT7,https://www.openstreetmap.org/node/9811053913
+OSM_ENTRANCE_10119709555,Pintu A – Haji Nawi,-6.2670047,106.7971975,OpenStreetMap subway_entrance; node 10119709555,2,0,,OSM:10119709555,OSM_STATION_MRT4,https://www.openstreetmap.org/node/10119709555
+OSM_ENTRANCE_10119709559,Pintu B – Haji Nawi,-6.2662668,106.7972391,OpenStreetMap subway_entrance; node 10119709559,2,0,,OSM:10119709559,OSM_STATION_MRT4,https://www.openstreetmap.org/node/10119709559
+OSM_ENTRANCE_10119754535,Pintu E – Haji Nawi,-6.2662624,106.7974647,OpenStreetMap subway_entrance; node 10119754535,2,0,,OSM:10119754535,OSM_STATION_MRT4,https://www.openstreetmap.org/node/10119754535
+OSM_ENTRANCE_10121357638,Pintu A – Senayan Mastercard,-6.2267562,106.8020237,OpenStreetMap subway_entrance; node 10121357638; ref=A,2,2,,OSM:10121357638,OSM_STATION_MRT8,https://www.openstreetmap.org/node/10121357638
+OSM_ENTRANCE_10121357641,Pintu B – Senayan Mastercard,-6.2262094,106.8027417,OpenStreetMap subway_entrance; node 10121357641; ref=B,2,2,,OSM:10121357641,OSM_STATION_MRT8,https://www.openstreetmap.org/node/10121357641
+OSM_ENTRANCE_10121357642,Pintu D – Senayan Mastercard,-6.2267586,106.802866,OpenStreetMap subway_entrance; node 10121357642; ref=D,2,2,,OSM:10121357642,OSM_STATION_MRT8,https://www.openstreetmap.org/node/10121357642
+OSM_ENTRANCE_10121357644,Pintu C – Dukuh Atas BNI,-6.2004291,106.8226753,OpenStreetMap subway_entrance; node 10121357644; ref=C,2,2,,OSM:10121357644,OSM_STATION_MRT12,https://www.openstreetmap.org/node/10121357644
+OSM_ENTRANCE_10121357645,Pintu B – Dukuh Atas BNI,-6.2011206,106.8225259,OpenStreetMap subway_entrance; node 10121357645; ref=B,2,2,,OSM:10121357645,OSM_STATION_MRT12,https://www.openstreetmap.org/node/10121357645
+OSM_ENTRANCE_10121357647,Pintu A – Dukuh Atas BNI,-6.2018685,106.8223631,OpenStreetMap subway_entrance; node 10121357647; ref=A,2,2,,OSM:10121357647,OSM_STATION_MRT12,https://www.openstreetmap.org/node/10121357647
+OSM_ENTRANCE_10121357648,Pintu D – Setiabudi Astra,-6.2087343,106.8220722,OpenStreetMap subway_entrance; node 10121357648; ref=D,2,2,,OSM:10121357648,OSM_STATION_MRT11,https://www.openstreetmap.org/node/10121357648
+OSM_ENTRANCE_10121357650,Pintu C – Setiabudi Astra,-6.209952,106.8216078,OpenStreetMap subway_entrance; node 10121357650; ref=C,2,2,,OSM:10121357650,OSM_STATION_MRT11,https://www.openstreetmap.org/node/10121357650
+OSM_ENTRANCE_10121357652,Pintu A – Setiabudi Astra,-6.2095325,106.8212311,OpenStreetMap subway_entrance; node 10121357652; ref=A,2,2,,OSM:10121357652,OSM_STATION_MRT11,https://www.openstreetmap.org/node/10121357652
+OSM_ENTRANCE_10121357653,Pintu B – Bendungan Hilir,-6.2146608,106.8179693,OpenStreetMap subway_entrance; node 10121357653; ref=B,2,2,,OSM:10121357653,OSM_STATION_MRT10,https://www.openstreetmap.org/node/10121357653
+OSM_ENTRANCE_10121357656,Pintu C – Bendungan Hilir,-6.2154778,106.8177998,OpenStreetMap subway_entrance; node 10121357656; ref=C,2,2,,OSM:10121357656,OSM_STATION_MRT10,https://www.openstreetmap.org/node/10121357656
+OSM_ENTRANCE_10121357657,Pintu A – Bendungan Hilir,-6.2150956,106.8174466,OpenStreetMap subway_entrance; node 10121357657; ref=A,2,2,,OSM:10121357657,OSM_STATION_MRT10,https://www.openstreetmap.org/node/10121357657
+OSM_ENTRANCE_10121357658,Pintu B – Istora Mandiri,-6.2221811,106.8084989,OpenStreetMap subway_entrance; node 10121357658; ref=B,2,2,,OSM:10121357658,OSM_STATION_MRT9,https://www.openstreetmap.org/node/10121357658
+OSM_ENTRANCE_10121357661,Pintu D – Istora Mandiri,-6.2221363,106.809395,OpenStreetMap subway_entrance; node 10121357661; ref=D,2,2,,OSM:10121357661,OSM_STATION_MRT9,https://www.openstreetmap.org/node/10121357661
+OSM_ENTRANCE_10121357662,Pintu C – Istora Mandiri,-6.223003,106.8081741,OpenStreetMap subway_entrance; node 10121357662; ref=C,2,2,,OSM:10121357662,OSM_STATION_MRT9,https://www.openstreetmap.org/node/10121357662
+OSM_ENTRANCE_10121357663,Pintu A – Istora Mandiri,-6.2225743,106.8078918,OpenStreetMap subway_entrance; node 10121357663; ref=A,2,2,,OSM:10121357663,OSM_STATION_MRT9,https://www.openstreetmap.org/node/10121357663
+OSM_ENTRANCE_11512591636,Pintu masuk · Lebak Bulus Bank Syariah Indonesia,-6.2894658,106.7753946,OpenStreetMap subway_entrance; node 11512591636,2,0,,OSM:11512591636,OSM_STATION_MRT1,https://www.openstreetmap.org/node/11512591636
+OSM_ENTRANCE_11512591650,Pintu D – Lebak Bulus Bank Syariah Indonesia,-6.2894375,106.7744743,OpenStreetMap subway_entrance; node 11512591650,2,0,,OSM:11512591650,OSM_STATION_MRT1,https://www.openstreetmap.org/node/11512591650
+OSM_ENTRANCE_11512591660,Pintu F – Lebak Bulus Bank Syariah Indonesia,-6.2894336,106.7753954,OpenStreetMap subway_entrance; node 11512591660,2,0,,OSM:11512591660,OSM_STATION_MRT1,https://www.openstreetmap.org/node/11512591660
+OSM_ENTRANCE_11512591668,Pintu A – Lebak Bulus Bank Syariah Indonesia,-6.2891429,106.7738932,OpenStreetMap subway_entrance; node 11512591668,2,0,,OSM:11512591668,OSM_STATION_MRT1,https://www.openstreetmap.org/node/11512591668
+OSM_ENTRANCE_11512593771,Pintu C – Lebak Bulus Bank Syariah Indonesia,-6.2891859,106.7757645,OpenStreetMap subway_entrance; node 11512593771,2,0,,OSM:11512593771,OSM_STATION_MRT1,https://www.openstreetmap.org/node/11512593771
+OSM_ENTRANCE_11512593774,Pintu B – Lebak Bulus Bank Syariah Indonesia,-6.289146,106.775311,OpenStreetMap subway_entrance; node 11512593774,2,0,,OSM:11512593774,OSM_STATION_MRT1,https://www.openstreetmap.org/node/11512593774
+OSM_ENTRANCE_11871166077,Pintu masuk · Bundaran HI Bank Jakarta,-6.1908686,106.8231563,OpenStreetMap subway_entrance; node 11871166077,2,0,,OSM:11871166077,OSM_STATION_MRT13,https://www.openstreetmap.org/node/11871166077
+OSM_ENTRANCE_11871166078,Pintu masuk · Bundaran HI Bank Jakarta,-6.1929032,106.8228096,OpenStreetMap subway_entrance; node 11871166078,2,0,,OSM:11871166078,OSM_STATION_MRT13,https://www.openstreetmap.org/node/11871166078
+OSM_ENTRANCE_11871166079,Pintu masuk · Bundaran HI Bank Jakarta,-6.1912043,106.8226944,OpenStreetMap subway_entrance; node 11871166079,2,0,,OSM:11871166079,OSM_STATION_MRT13,https://www.openstreetmap.org/node/11871166079
+OSM_ENTRANCE_12029431503,Pintu masuk · Blok M BCA,-6.2436934,106.7985714,OpenStreetMap subway_entrance; node 12029431503,2,0,,OSM:12029431503,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12029431503
+OSM_ENTRANCE_12029431504,Pintu masuk · Blok M BCA,-6.2435181,106.7982898,OpenStreetMap subway_entrance; node 12029431504,2,0,,OSM:12029431504,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12029431504
+OSM_ENTRANCE_12029431513,Pintu masuk · Blok M BCA,-6.2439715,106.7979773,OpenStreetMap subway_entrance; node 12029431513,2,0,,OSM:12029431513,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12029431513
+OSM_ENTRANCE_12029431514,Pintu masuk · Blok M BCA,-6.2449165,106.7982614,OpenStreetMap subway_entrance; node 12029431514,2,0,,OSM:12029431514,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12029431514
+OSM_ENTRANCE_12033476987,Pintu masuk · Blok M BCA,-6.2438821,106.7979777,OpenStreetMap subway_entrance; node 12033476987,2,0,,OSM:12033476987,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12033476987
+OSM_ENTRANCE_12033477003,Pintu masuk · Blok M BCA,-6.2449373,106.7979733,OpenStreetMap subway_entrance; node 12033477003,2,0,,OSM:12033477003,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12033477003
+OSM_ENTRANCE_12033477013,Pintu masuk · Blok M BCA,-6.2438176,106.7979974,OpenStreetMap subway_entrance; node 12033477013,2,0,,OSM:12033477013,OSM_STATION_MRT6,https://www.openstreetmap.org/node/12033477013
+OSM_ENTRANCE_12033813715,Pintu masuk · Blok A Visa,-6.255381,106.7972876,OpenStreetMap subway_entrance; node 12033813715,2,0,,OSM:12033813715,OSM_STATION_MRT5,https://www.openstreetmap.org/node/12033813715
+OSM_ENTRANCE_12033813753,Pintu masuk · Blok A Visa,-6.2560844,106.7970105,OpenStreetMap subway_entrance; node 12033813753,2,0,,OSM:12033813753,OSM_STATION_MRT5,https://www.openstreetmap.org/node/12033813753
+OSM_ENTRANCE_12033813759,Pintu masuk · Blok A Visa,-6.2553607,106.7970844,OpenStreetMap subway_entrance; node 12033813759,2,0,,OSM:12033813759,OSM_STATION_MRT5,https://www.openstreetmap.org/node/12033813759
+OSM_ENTRANCE_12041655730,Pintu C – Haji Nawi,-6.2670552,106.7974495,OpenStreetMap subway_entrance; node 12041655730,2,0,,OSM:12041655730,OSM_STATION_MRT4,https://www.openstreetmap.org/node/12041655730
+OSM_ENTRANCE_12041655731,Pintu D – Haji Nawi,-6.2669636,106.7974546,OpenStreetMap subway_entrance; node 12041655731,2,0,,OSM:12041655731,OSM_STATION_MRT4,https://www.openstreetmap.org/node/12041655731
+OSM_ENTRANCE_12041984687,Pintu A – Cipete Raya TUKU,-6.2786329,106.7971235,OpenStreetMap subway_entrance; node 12041984687,2,0,,OSM:12041984687,OSM_STATION_MRT3,https://www.openstreetmap.org/node/12041984687
+OSM_ENTRANCE_12041984705,Pintu B – Cipete Raya TUKU,-6.2780684,106.7972577,OpenStreetMap subway_entrance; node 12041984705,2,0,,OSM:12041984705,OSM_STATION_MRT3,https://www.openstreetmap.org/node/12041984705
+OSM_ENTRANCE_12041984706,Pintu C – Cipete Raya TUKU,-6.2779199,106.7973008,OpenStreetMap subway_entrance; node 12041984706,2,0,,OSM:12041984706,OSM_STATION_MRT3,https://www.openstreetmap.org/node/12041984706
+OSM_ENTRANCE_12041984807,Pintu E – Cipete Raya TUKU,-6.278655,106.7974014,OpenStreetMap subway_entrance; node 12041984807,2,0,,OSM:12041984807,OSM_STATION_MRT3,https://www.openstreetmap.org/node/12041984807
+OSM_ENTRANCE_12041984808,Pintu D – Cipete Raya TUKU,-6.2787201,106.7973837,OpenStreetMap subway_entrance; node 12041984808,2,0,,OSM:12041984808,OSM_STATION_MRT3,https://www.openstreetmap.org/node/12041984808
+OSM_ENTRANCE_12041984815,Pintu F – Cipete Raya TUKU,-6.2780505,106.7975292,OpenStreetMap subway_entrance; node 12041984815,2,0,,OSM:12041984815,OSM_STATION_MRT3,https://www.openstreetmap.org/node/12041984815
+OSM_ENTRANCE_12042877807,Pintu D – Fatmawati Indomaret,-6.2925798,106.793238,OpenStreetMap subway_entrance; node 12042877807,2,0,,OSM:12042877807,OSM_STATION_MRT2,https://www.openstreetmap.org/node/12042877807
+OSM_ENTRANCE_12042877815,Pintu A – Fatmawati Indomaret,-6.2923659,106.7932315,OpenStreetMap subway_entrance; node 12042877815,2,0,,OSM:12042877815,OSM_STATION_MRT2,https://www.openstreetmap.org/node/12042877815
+OSM_ENTRANCE_12042877899,Pintu B – Fatmawati Indomaret,-6.292584,106.7917628,OpenStreetMap subway_entrance; node 12042877899,2,0,,OSM:12042877899,OSM_STATION_MRT2,https://www.openstreetmap.org/node/12042877899
+OSM_ENTRANCE_12042877900,Pintu C – Fatmawati Indomaret,-6.2925839,106.7918068,OpenStreetMap subway_entrance; node 12042877900,2,0,,OSM:12042877900,OSM_STATION_MRT2,https://www.openstreetmap.org/node/12042877900
+OSM_ENTRANCE_13456511728,Pintu masuk · Bundaran HI Bank Jakarta,-6.1927272,106.8230221,OpenStreetMap subway_entrance; node 13456511728,2,0,,OSM:13456511728,OSM_STATION_MRT13,https://www.openstreetmap.org/node/13456511728
+OSM_ENTRANCE_13456511730,Pintu masuk · Bundaran HI Bank Jakarta,-6.1915126,106.8231663,OpenStreetMap subway_entrance; node 13456511730,2,0,,OSM:13456511730,OSM_STATION_MRT13,https://www.openstreetmap.org/node/13456511730

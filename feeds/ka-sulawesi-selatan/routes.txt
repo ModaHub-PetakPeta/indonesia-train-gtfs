@@ -1,0 +1,3 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+KAS_LONTARA,ka_sulsel,Lontara,Mandai – Palanro / Mandai – Garongkong,2,1D3C78,FFFFFF
+KAS_ANDALAN_CELEBES,ka_sulsel,Andalan Celebes,Mangilu – Garongkong,2,1D3C78,FFFFFF

@@ -1,0 +1,556 @@
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,shape_id
+R_Airlangga,G26_HARIAN,T26_305,Pasarsenen,305,1,SH_0024
+R_Airlangga,G26_HARIAN,T26_306,Surabaya Pasarturi,306,0,SH_0021
+R_Ambarawa_Ekspres,G26_HARIAN,T26_273,Semarang Poncol,273,1,SH_0115
+R_Ambarawa_Ekspres,G26_HARIAN,T26_274,Surabaya Pasarturi,274,0,SH_0116
+R_Ambarawa_Ekspres,G26_HARIAN,T26_303,Semarang Poncol,303,1,SH_0115
+R_Ambarawa_Ekspres,G26_HARIAN,T26_304,Surabaya Pasarturi,304,0,SH_0116
+R_Argo_Anjasmoro,G26_HARIAN,T26_35,Gambir,35,1,SH_0310
+R_Argo_Anjasmoro,G26_HARIAN,T26_36,Surabaya Pasarturi,36,0,SH_0311
+R_Argo_Bromo_Anggrek,G26_HARIAN,T26_1,Gambir,1,1,SH_0310
+R_Argo_Bromo_Anggrek,G26_HARIAN,T26_2,Surabaya Pasarturi,2,0,SH_0311
+R_Argo_Bromo_Anggrek,G26_HARIAN,T26_3,Gambir,3,1,SH_0310
+R_Argo_Bromo_Anggrek,G26_HARIAN,T26_4,Surabaya Pasarturi,4,0,SH_0311
+R_Argo_Dwipangga,G26_HARIAN,T26_15,Gambir,15,1,SH_0005
+R_Argo_Dwipangga,G26_HARIAN,T26_16,Solobalapan,16,0,SH_0006
+R_Argo_Lawu,G26_HARIAN,T26_13,Gambir,13,1,SH_0005
+R_Argo_Lawu,G26_HARIAN,T26_14,Solobalapan,14,0,SH_0006
+R_Argo_Semeru,G26_HARIAN,T26_5,Gambir,5,1,SH_0312
+R_Argo_Semeru,G26_HARIAN,T26_6,Surabayagubeng,6,0,SH_0313
+R_Argo_Wilis,G26_HARIAN,T26_10,Surabayagubeng,10,0,SH_0012
+R_Argo_Wilis,G26_HARIAN,T26_9,Bandung,9,1,SH_0011
+R_Arjuno_Ekspres,G26_FAKULTATIF,T26_335F,Malang,335F,1,SH_0007
+R_Arjuno_Ekspres,G26_FAKULTATIF,T26_336F,Surabayagubeng,336F,0,SH_0008
+R_Bandara_SMO,G26_HARIAN,T26_595,Adi Soemarmo,595,1,SH_T_324_G26
+R_Bandara_SMO,G26_HARIAN,T26_596,Caruban,596,0,SH_T_323_G26
+R_Bandara_SMO,G26_HARIAN,T26_597,Adi Soemarmo,597,1,SH_T_322_G26
+R_Bandara_SMO,G26_HARIAN,T26_598,Madiun,598,0,SH_0138
+R_Bandara_SMO,G26_HARIAN,T26_599,Adi Soemarmo,599,1,SH_0137
+R_Bandara_SMO,G26_HARIAN,T26_600,Madiun,600,0,SH_0138
+R_Bandara_SMO,G26_HARIAN,T26_601,Adi Soemarmo,601,1,SH_0137
+R_Bandara_SMO,G26_HARIAN,T26_602,Madiun,602,0,SH_0138
+R_Bandara_SMO,G26_HARIAN,T26_603,Adi Soemarmo,603,1,SH_0137
+R_Bandara_SMO,G26_HARIAN,T26_604,Caruban,604,0,SH_T_323_G26
+R_Bandara_YIA,G26_HARIAN,T26_541,Yogyakarta International Airport,541,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_581,Yogyakarta International Airport,581,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_567,Yogyakarta International Airport,567,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_543,Yogyakarta International Airport,543,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_555,Yogyakarta International Airport,555,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_569,Yogyakarta International Airport,569,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_545,Yogyakarta International Airport,545,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_583,Yogyakarta International Airport,583,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_557,Yogyakarta International Airport,557,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_547,Yogyakarta International Airport,547,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_571,Yogyakarta International Airport,571,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_559,Yogyakarta International Airport,559,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_585,Yogyakarta International Airport,585,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_573,Yogyakarta International Airport,573,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_549,Yogyakarta International Airport,549,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_587,Yogyakarta International Airport,587,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_561,Yogyakarta International Airport,561,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_575,Yogyakarta International Airport,575,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_551,Yogyakarta International Airport,551,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_563,Yogyakarta International Airport,563,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_577,Yogyakarta International Airport,577,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_589,Yogyakarta International Airport,589,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_553,Yogyakarta International Airport,553,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_565,Yogyakarta International Airport,565,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_579,Yogyakarta International Airport,579,1,SH_0135
+R_Bandara_YIA,G26_HARIAN,T26_542,Yogyakarta,542,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_582,Yogyakarta,582,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_568,Yogyakarta,568,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_544,Yogyakarta,544,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_556,Yogyakarta,556,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_570,Yogyakarta,570,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_546,Yogyakarta,546,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_558,Yogyakarta,558,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_584,Yogyakarta,584,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_548,Yogyakarta,548,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_572,Yogyakarta,572,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_560,Yogyakarta,560,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_586,Yogyakarta,586,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_574,Yogyakarta,574,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_550,Yogyakarta,550,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_562,Yogyakarta,562,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_576,Yogyakarta,576,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_588,Yogyakarta,588,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_552,Yogyakarta,552,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_564,Yogyakarta,564,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_578,Yogyakarta,578,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_590,Yogyakarta,590,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_554,Yogyakarta,554,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_566,Yogyakarta,566,0,SH_0136
+R_Bandara_YIA,G26_HARIAN,T26_580,Yogyakarta,580,0,SH_0136
+R_Bangunkarta,G26_HARIAN,T26_175,Pasarsenen,175,1,SH_0063
+R_Bangunkarta,G26_HARIAN,T26_176,Jombang,176,0,SH_G26_001
+R_Banyubiru,G26_FAKULTATIF,T26_259F,Semarang Tawang,259F,1,SH_0080
+R_Banyubiru,G26_FAKULTATIF,T26_260F,Solobalapan,260F,0,SH_0098
+R_Banyubiru,G26_FAKULTATIF,T26_337F,Semarang Tawang,337F,1,SH_0080
+R_Banyubiru,G26_FAKULTATIF,T26_338F,Solobalapan,338F,0,SH_0098
+R_Batara_Kresna,G26_HARIAN,T26_527,Purwosari,527,1,SH_0189
+R_Batara_Kresna,G26_HARIAN,T26_528,Wonogiri,528,0,SH_0190
+R_Batara_Kresna,G26_HARIAN,T26_529,Purwosari,529,1,SH_0189
+R_Batara_Kresna,G26_HARIAN,T26_530,Wonogiri,530,0,SH_0190
+R_Batara_Kresna,G26_HARIAN,T26_531,Purwosari,531,1,SH_0189
+R_Batara_Kresna,G26_HARIAN,T26_532,Wonogiri,532,0,SH_0190
+R_Batara_Kresna,G26_HARIAN,T26_533,Purwosari,533,1,SH_0189
+R_Batara_Kresna,G26_HARIAN,T26_534,Wonogiri,534,0,SH_0190
+R_Bengawan,G26_HARIAN,T26_315,Pasarsenen,315,1,SH_0125
+R_Bengawan,G26_HARIAN,T26_316,Purwosari,316,0,SH_0126
+R_Bima,G26_HARIAN,T26_7,Gambir,7,1,SH_0312
+R_Bima,G26_HARIAN,T26_8,Surabayagubeng,8,0,SH_0313
+R_Blambangan_Ekspres,G26_HARIAN,T26_146_147,Ketapang,146/147,0,SH_G26_J_146_147
+R_Blambangan_Ekspres,G26_HARIAN,T26_148_145,Pasarsenen,148/145,1,SH_G26_J_148_145
+R_Blora_Jaya,G26_FAKULTATIF,T26_275F,Semarang Poncol,275F,1,SH_G26_002
+R_Blora_Jaya,G26_FAKULTATIF,T26_276F,Cepu,276F,0,SH_G26_003
+R_Bogowonto,G26_HARIAN,T26_191,Pasarsenen,191,1,SH_0029
+R_Bogowonto,G26_HARIAN,T26_192,Lempuyangan,192,0,SH_0030
+R_Brantas,G26_HARIAN,T26_151,Pasarsenen,151,1,SH_0053
+R_Brantas,G26_HARIAN,T26_152,Blitar,152,0,SH_0054
+R_Brawijaya,G26_HARIAN,T26_51,Gambir,51,1,SH_0319
+R_Brawijaya,G26_HARIAN,T26_52,Malang,52,0,SH_0320
+R_Brawijaya,G26_HARIAN,T26_53,Gambir,53,1,SH_0319
+R_Brawijaya,G26_HARIAN,T26_54,Malang,54,0,SH_0320
+R_Cakrabuana,G26_HARIAN,T26_121,Gambir,121,1,SH_0039
+R_Cakrabuana,G26_HARIAN,T26_122,Cirebon,122,0,SH_0038
+R_Cakrabuana,G26_HARIAN,T26_123,Gambir,123,1,SH_0035
+R_Cakrabuana,G26_HARIAN,T26_124,Purwokerto,124,0,SH_0040
+R_Cheribon_Fakultatif,G26_FAKULTATIF,T26_143F,Gambir,143F,1,SH_0035
+R_Cheribon_Fakultatif,G26_FAKULTATIF,T26_144F,Cirebon,144F,0,SH_0038
+R_Cikuray,G26_HARIAN,T26_333,Pasarsenen,333,1,SH_0133
+R_Cikuray,G26_HARIAN,T26_334,Garut,334,0,SH_0134
+R_Ciremai,G26_HARIAN,T26_205_208,Bandung,205/208,1,SH_G26_J_205_208
+R_Ciremai,G26_HARIAN,T26_207_206,Semarang Tawang,207/206,0,SH_G26_J_207_206
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_466,Surabaya Pasarturi,466,0,SH_0170
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_474,Surabaya Pasarturi,474,0,SH_0170
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_467,Sidoarjo,467,1,SH_0171
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_471,Sidoarjo,471,1,SH_0171
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_468,Surabaya Pasarturi,468,0,SH_0172
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_472,Surabaya Pasarturi,472,0,SH_0172
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_469,Bojonegoro,469,1,SH_0173
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_470,Surabaya Pasarturi,470,0,SH_0174
+R_Commuter_Line_Arjonegoro,G26_HARIAN,T26_473,Babat,473,1,SH_0175
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_414,Cicalengka,414,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_396,Cicalengka,396,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_406,Cicalengka,406,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_416,Cicalengka,416,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_424,Cicalengka,424,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_398,Cicalengka,398,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_390,Cicalengka,390,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_408,Cicalengka,408,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_418,Cicalengka,418,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_426,Cicalengka,426,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_400,Cicalengka,400,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_392,Cicalengka,392,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_410,Cicalengka,410,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_420,Cicalengka,420,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_428,Cicalengka,428,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_402,Cicalengka,402,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_394,Cicalengka,394,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_422,Cicalengka,422,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_430,Cicalengka,430,0,SH_0150
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_405,Padalarang,405,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_415,Padalarang,415,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_397,Padalarang,397,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_407,Padalarang,407,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_417,Padalarang,417,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_425,Padalarang,425,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_399,Padalarang,399,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_391,Padalarang,391,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_409,Padalarang,409,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_419,Padalarang,419,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_427,Padalarang,427,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_401,Padalarang,401,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_393,Padalarang,393,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_411,Padalarang,411,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_421,Padalarang,421,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_429,Padalarang,429,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_395,Padalarang,395,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_431,Padalarang,431,1,SH_0151
+R_Commuter_Line_Bandung_Raya,G26_HARIAN,T26_403,Purwakarta,403,1,SH_0152
+R_Commuter_Line_Blorasura,G26_HARIAN,T26_462,Surabaya Pasarturi,462,0,SH_G26_004
+R_Commuter_Line_Blorasura,G26_HARIAN,T26_464,Surabaya Pasarturi,464,0,SH_G26_004
+R_Commuter_Line_Blorasura,G26_HARIAN,T26_463,Cepu,463,1,SH_0169
+R_Commuter_Line_Blorasura,G26_HARIAN,T26_465,Cepu,465,1,SH_0169
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_435,Kertosono,435,1,SH_0157
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_437,Kertosono,437,1,SH_0157
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_439,Kertosono,439,1,SH_0157
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_441,Kertosono,441,1,SH_0157
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_443,Kertosono,443,1,SH_0157
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_445,Kertosono,445,1,SH_0157
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_436,Surabayakota,436,0,SH_0158
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_438,Surabayakota,438,0,SH_0158
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_440,Surabayakota,440,0,SH_0158
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_442,Malang,442,0,SH_0159
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_444,Blitar,444,0,SH_0160
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_446,Surabayakota,446,0,SH_0161
+R_Commuter_Line_Dhoho,G26_HARIAN,T26_448,Surabayakota,448,0,SH_0162
+R_Commuter_Line_Garut,G26_HARIAN,T26_386,Garut,386,0,SH_0147
+R_Commuter_Line_Garut,G26_HARIAN,T26_388,Garut,388,0,SH_0147
+R_Commuter_Line_Garut,G26_HARIAN,T26_387,Purwakarta,387,1,SH_0148
+R_Commuter_Line_Garut,G26_HARIAN,T26_389,Padalarang,389,1,SH_0149
+R_Commuter_Line_Garut,G26_HARIAN,T26_412,Cibatu,412,0,SH_0153
+R_Commuter_Line_Garut,G26_HARIAN,T26_423,Padalarang,423,1,SH_0154
+R_Commuter_Line_Jatiluhur,G26_HARIAN,T26_381,Cikarang,381,1,SH_0143
+R_Commuter_Line_Jatiluhur,G26_HARIAN,T26_383,Cikarang,383,1,SH_0143
+R_Commuter_Line_Jatiluhur,G26_HARIAN,T26_382,Cikampek,382,0,SH_0144
+R_Commuter_Line_Jatiluhur,G26_HARIAN,T26_384,Cikampek,384,0,SH_0144
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_496,Surabaya Pasarturi,496,0,SH_0178
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_486,Surabaya Pasarturi,486,0,SH_0178
+R_Commuter_Line_Jenggala_Krian,G26_HARIAN,T26_500,Surabaya Pasarturi,500,0,SH_0182
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_490,Surabaya Pasarturi,490,0,SH_0178
+R_Commuter_Line_Jenggala_Krian,G26_HARIAN,T26_504,Surabaya Pasarturi,504,0,SH_0182
+R_Commuter_Line_Jenggala_Krian,G26_HARIAN,T26_485,Mojokerto,485,1,SH_0177
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_499,Mojokerto,499,1,SH_0181
+R_Commuter_Line_Jenggala_Krian,G26_HARIAN,T26_489,Mojokerto,489,1,SH_0177
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_503,Mojokerto,503,1,SH_0181
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_497,Indro,497,1,SH_0179
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_487,Indro,487,1,SH_0179
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_501,Indro,501,1,SH_0179
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_491,Indro,491,1,SH_0179
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_498,Surabaya Pasarturi,498,0,SH_0180
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_488,Surabaya Pasarturi,488,0,SH_0180
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_502,Surabaya Pasarturi,502,0,SH_0180
+R_Commuter_Line_Jenggala_Indro,G26_HARIAN,T26_492,Surabaya Pasarturi,492,0,SH_0180
+R_Commuter_Line_Jenggala_Babat,G26_HARIAN,T26_483,Babat,483,1,SH_0175
+R_Commuter_Line_Jenggala_Babat,G26_HARIAN,T26_505,Babat,505,1,SH_0175
+R_Commuter_Line_Jenggala_Babat,G26_HARIAN,T26_484,Surabaya Pasarturi,484,0,SH_0170
+R_Commuter_Line_Jenggala_Babat,G26_HARIAN,T26_506,Surabaya Pasarturi,506,0,SH_0170
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_493,Sidoarjo,493,1,SH_0171
+R_Commuter_Line_Jenggala_Sidoarjo,G26_HARIAN,T26_494,Surabaya Pasarturi,494,0,SH_0172
+R_Commuter_Line_Merak,G26_HARIAN,T26_357,Rangkasbitung,357,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_359,Rangkasbitung,359,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_361,Rangkasbitung,361,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_363,Rangkasbitung,363,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_365,Rangkasbitung,365,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_367,Rangkasbitung,367,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_369,Rangkasbitung,369,1,SH_0139
+R_Commuter_Line_Merak,G26_HARIAN,T26_358,Merak,358,0,SH_0140
+R_Commuter_Line_Merak,G26_HARIAN,T26_360,Merak,360,0,SH_0140
+R_Commuter_Line_Merak,G26_HARIAN,T26_362,Merak,362,0,SH_0140
+R_Commuter_Line_Merak,G26_HARIAN,T26_364,Merak,364,0,SH_0140
+R_Commuter_Line_Merak,G26_HARIAN,T26_366,Merak,366,0,SH_0140
+R_Commuter_Line_Merak,G26_HARIAN,T26_368,Merak,368,0,SH_0140
+R_Commuter_Line_Merak,G26_HARIAN,T26_370,Merak,370,0,SH_0140
+R_Commuter_Line_Penataran,G26_HARIAN,T26_460,Surabayakota,460,0,SH_0164
+R_Commuter_Line_Penataran,G26_HARIAN,T26_450,Surabayakota,450,0,SH_0164
+R_Commuter_Line_Penataran,G26_HARIAN,T26_452,Surabayakota,452,0,SH_0164
+R_Commuter_Line_Penataran,G26_HARIAN,T26_454,Surabayakota,454,0,SH_0164
+R_Commuter_Line_Penataran,G26_HARIAN,T26_456,Surabayakota,456,0,SH_0164
+R_Commuter_Line_Penataran,G26_HARIAN,T26_458,Surabayakota,458,0,SH_0164
+R_Commuter_Line_Penataran,G26_HARIAN,T26_453,Kertosono,453,1,SH_0166
+R_Commuter_Line_Penataran,G26_HARIAN,T26_455,Kertosono,455,1,SH_0166
+R_Commuter_Line_Penataran,G26_HARIAN,T26_457,Kertosono,457,1,SH_0166
+R_Commuter_Line_Penataran,G26_HARIAN,T26_449,Kertosono,449,1,SH_0163
+R_Commuter_Line_Penataran,G26_HARIAN,T26_451,Kertosono,451,1,SH_0165
+R_Commuter_Line_Penataran,G26_HARIAN,T26_459,Blitar,459,1,SH_0167
+R_Commuter_Line_Penataran,G26_HARIAN,T26_461,Malang,461,1,SH_0168
+R_Commuter_Line_Supas,G26_HARIAN,T26_481,Probolinggo,481,1,SH_G26_005
+R_Commuter_Line_Supas,G26_HARIAN,T26_475,Probolinggo,475,1,SH_G26_006
+R_Commuter_Line_Supas,G26_HARIAN,T26_476,Surabayakota,476,0,SH_G26_007
+R_Commuter_Line_Supas,G26_HARIAN,T26_482,Surabayakota,482,0,SH_G26_008
+R_Commuter_Line_Supas,G26_HARIAN,T26_477,Pasuruan,477,1,SH_G26_009
+R_Commuter_Line_Supas,G26_HARIAN,T26_479,Pasuruan,479,1,SH_G26_009
+R_Commuter_Line_Supas,G26_HARIAN,T26_478,Surabayakota,478,0,SH_0176
+R_Commuter_Line_Supas,G26_HARIAN,T26_480,Surabayakota,480,0,SH_0176
+R_Commuter_Line_Walahar,G26_HARIAN,T26_371,Cikarang,371,1,SH_0141
+R_Commuter_Line_Walahar,G26_HARIAN,T26_373,Cikarang,373,1,SH_0141
+R_Commuter_Line_Walahar,G26_HARIAN,T26_375,Cikarang,375,1,SH_0141
+R_Commuter_Line_Walahar,G26_HARIAN,T26_377,Cikarang,377,1,SH_0141
+R_Commuter_Line_Walahar,G26_HARIAN,T26_379,Cikarang,379,1,SH_0141
+R_Commuter_Line_Walahar,G26_HARIAN,T26_372,Purwakarta,372,0,SH_0142
+R_Commuter_Line_Walahar,G26_HARIAN,T26_374,Purwakarta,374,0,SH_0142
+R_Commuter_Line_Walahar,G26_HARIAN,T26_376,Purwakarta,376,0,SH_0142
+R_Commuter_Line_Walahar,G26_HARIAN,T26_378,Purwakarta,378,0,SH_0142
+R_Commuter_Line_Walahar,G26_HARIAN,T26_380,Purwakarta,380,0,SH_0142
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_720,Palur,720,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_730,Palur,730,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_702,Palur,702,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_712,Palur,712,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_722,Palur,722,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_732F,Palur,732F,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_704,Palur,704,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_714,Palur,714,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_706,Palur,706,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_724F,Palur,724F,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_716,Palur,716,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_734F,Palur,734F,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_708,Palur,708,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_726,Palur,726,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_718,Palur,718,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_736,Palur,736,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_710F,Palur,710F,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_728,Palur,728,0,SH_0194
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_701,Yogyakarta,701,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_711,Yogyakarta,711,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_721,Yogyakarta,721,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_731F,Yogyakarta,731F,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_703,Yogyakarta,703,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_713,Yogyakarta,713,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_705,Yogyakarta,705,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_723F,Yogyakarta,723F,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_715,Yogyakarta,715,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_FAKULTATIF,T26_733F,Yogyakarta,733F,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_707,Yogyakarta,707,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_725,Yogyakarta,725,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_717,Yogyakarta,717,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_735,Yogyakarta,735,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_709,Yogyakarta,709,1,SH_0193
+R_Commuter_Line_Yogyakarta,G26_HARIAN,T26_727,Yogyakarta,727,1,SH_0193
+R_Dharmawangsa_Ekspres,G26_HARIAN,T26_179,Pasarsenen,179,1,SH_0024
+R_Dharmawangsa_Ekspres,G26_HARIAN,T26_180,Surabaya Pasarturi,180,0,SH_0021
+R_Fajar_Utama_Solo,G26_HARIAN,T26_184,Solobalapan,184,0,SH_0014
+R_Fajar_Utama_Yk,G26_HARIAN,T26_197,Pasarsenen,197,1,SH_0031
+R_Fajar_Utama_Yk,G26_HARIAN,T26_198,Yogyakarta,198,0,SH_0032
+R_Gajahwong,G26_HARIAN,T26_193,Pasarsenen,193,1,SH_0029
+R_Gajahwong,G26_HARIAN,T26_194,Lempuyangan,194,0,SH_0030
+R_Gajayana,G26_HARIAN,T26_49,Gambir,49,1,SH_0317
+R_Gajayana,G26_HARIAN,T26_50,Malang,50,0,SH_0318
+R_Gayabaru_Malam_Selatan,G26_HARIAN,T26_89,Pasarsenen,89,1,SH_0019
+R_Gayabaru_Malam_Selatan,G26_HARIAN,T26_90,Surabayagubeng,90,0,SH_0020
+R_Gumarang,G26_HARIAN,T26_177,Pasarsenen,177,1,SH_0024
+R_Gumarang,G26_HARIAN,T26_178,Surabaya Pasarturi,178,0,SH_0021
+R_Gunungjati,G26_HARIAN,T26_117,Gambir,117,1,SH_0035
+R_Gunungjati,G26_HARIAN,T26_118,Semarang Tawang,118,0,SH_0036
+R_Gunungjati,G26_HARIAN,T26_119,Gambir,119,1,SH_0037
+R_Gunungjati,G26_HARIAN,T26_120,Cirebon,120,0,SH_0038
+R_Harina,G26_HARIAN,T26_101_104,Bandung,101/104,1,SH_G26_J_101_104
+R_Harina,G26_HARIAN,T26_103_102,Surabaya Pasarturi,103/102,0,SH_G26_J_103_102
+R_Harina,G26_HARIAN,T26_97_100,Bandung,97/100,1,SH_G26_J_97_100
+R_Harina,G26_HARIAN,T26_99_98,Surabaya Pasarturi,99/98,0,SH_G26_J_99_98
+R_Ijen_Ekspres,G26_FAKULTATIF,T26_222F_223F,Malang,222F/223F,1,SH_G26_J_222F_223F
+R_Ijen_Ekspres,G26_FAKULTATIF,T26_224F_221F,Ketapang,224F/221F,0,SH_G26_J_224F_221F
+R_Jaka_Tingkir,G26_HARIAN,T26_297,Pasarsenen,297,1,SH_0013
+R_Jaka_Tingkir,G26_HARIAN,T26_298,Solobalapan,298,0,SH_0014
+R_Jayabaya,G26_HARIAN,T26_92_93,Malang,92/93,0,SH_G26_J_92_93
+R_Jayabaya,G26_HARIAN,T26_94_91,Pasarsenen,94/91,1,SH_G26_J_94_91
+R_Jayakarta,G26_HARIAN,T26_289,Pasarsenen,289,1,SH_0019
+R_Jayakarta,G26_HARIAN,T26_290,Surabayagubeng,290,0,SH_G26_010
+R_Joglosemarkerto,G26_HARIAN,T26_231_232,Solobalapan,231/232,0,SH_G26_J_231_232
+R_Joglosemarkerto,G26_HARIAN,T26_233,Tegal,233,1,SH_0078
+R_Joglosemarkerto,G26_HARIAN,T26_234,Solobalapan,234,0,SH_0079
+R_Joglosemarkerto,G26_HARIAN,T26_235,Semarang Tawang,235,1,SH_0080
+R_Joglosemarkerto,G26_HARIAN,T26_238,Solobalapan,238,0,SH_0077
+R_Joglosemarkerto,G26_HARIAN,T26_239,Tegal,239,1,SH_0081
+R_Joglosemarkerto,G26_HARIAN,T26_247,Cilacap,247,1,SH_0082
+R_Joglosemarkerto,G26_HARIAN,T26_248,Yogyakarta,248,0,SH_0083
+R_Ka_Feeder,G26_FAKULTATIF,T26_611F,Padalarang,611F,1,SH_0191
+R_Ka_Feeder,G26_FAKULTATIF,T26_612F,Bandung,612F,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_613,Padalarang,613,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_614,Bandung,614,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_615,Padalarang,615,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_616,Bandung,616,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_617,Padalarang,617,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_618,Bandung,618,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_619,Padalarang,619,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_620,Bandung,620,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_621,Padalarang,621,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_622,Bandung,622,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_623,Padalarang,623,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_624,Bandung,624,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_625,Padalarang,625,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_626,Bandung,626,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_627,Padalarang,627,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_628,Bandung,628,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_629,Padalarang,629,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_630,Bandung,630,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_631,Padalarang,631,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_632,Bandung,632,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_633,Padalarang,633,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_634,Bandung,634,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_635,Padalarang,635,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_636,Bandung,636,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_637,Padalarang,637,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_638,Bandung,638,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_639,Padalarang,639,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_640,Bandung,640,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_641,Padalarang,641,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_642,Bandung,642,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_643,Padalarang,643,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_644,Bandung,644,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_645,Padalarang,645,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_646,Bandung,646,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_647,Padalarang,647,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_648,Bandung,648,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_649,Padalarang,649,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_650,Bandung,650,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_651,Padalarang,651,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_652,Bandung,652,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_653,Padalarang,653,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_654,Bandung,654,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_655,Padalarang,655,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_656,Bandung,656,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_657,Padalarang,657,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_658,Bandung,658,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_659,Padalarang,659,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_660,Bandung,660,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_661,Padalarang,661,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_662,Bandung,662,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_663,Padalarang,663,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_664,Bandung,664,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_665,Padalarang,665,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_666,Bandung,666,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_667,Padalarang,667,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_668,Bandung,668,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_669,Padalarang,669,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_670,Bandung,670,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_671,Padalarang,671,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_672,Bandung,672,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_673,Padalarang,673,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_674,Bandung,674,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_675,Padalarang,675,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_676,Bandung,676,0,SH_0192
+R_Ka_Feeder,G26_HARIAN,T26_677,Padalarang,677,1,SH_0191
+R_Ka_Feeder,G26_HARIAN,T26_678,Bandung,678,0,SH_0192
+R_Ka_Feeder,G26_FAKULTATIF,T26_679F,Padalarang,679F,1,SH_0191
+R_Ka_Feeder,G26_FAKULTATIF,T26_680F,Bandung,680F,0,SH_0192
+R_Ka_Feeder,G26_FAKULTATIF,T26_681F,Padalarang,681F,1,SH_0191
+R_Ka_Feeder,G26_FAKULTATIF,T26_682F,Bandung,682F,0,SH_0192
+R_Kahuripan,G26_HARIAN,T26_307,Kiaracondong,307,1,SH_0117
+R_Kahuripan,G26_HARIAN,T26_308,Blitar,308,0,SH_0118
+R_Kaligung,G26_HARIAN,T26_249,Brebes,249,1,SH_0090
+R_Kaligung,G26_HARIAN,T26_250,Semarang Poncol,250,0,SH_0091
+R_Kaligung,G26_HARIAN,T26_251,Tegal,251,1,SH_0092
+R_Kaligung,G26_HARIAN,T26_252,Semarang Poncol,252,0,SH_0091
+R_Kaligung,G26_HARIAN,T26_253,Cirebon Prujakan,253,1,SH_0093
+R_Kaligung,G26_HARIAN,T26_254,Semarang Poncol,254,0,SH_0094
+R_Kaligung,G26_HARIAN,T26_255,Tegal,255,1,SH_0092
+R_Kaligung,G26_HARIAN,T26_256,Semarang Poncol,256,0,SH_0095
+R_Kaligung,G26_FAKULTATIF,T26_257F,Tegal,257F,1,SH_0092
+R_Kaligung,G26_FAKULTATIF,T26_258F,Semarang Poncol,258F,0,SH_0095
+R_Kamandaka,G26_HARIAN,T26_227_228,Semarang Tawang,227/228,0,SH_G26_J_227_228
+R_Kamandaka,G26_HARIAN,T26_229_230,Purwokerto,229/230,1,SH_G26_J_229_230
+R_Kamandaka,G26_HARIAN,T26_237_236,Purwokerto,237/236,1,SH_G26_J_237_236
+R_Kamandaka,G26_HARIAN,T26_240_241_242,Semarang Tawang,240/241/242,0,SH_G26_J_240_241_242
+R_Kamandaka,G26_HARIAN,T26_243_244_245,Cilacap,243/244/245,1,SH_G26_J_243_244_245
+R_Kertajaya,G26_HARIAN,T26_295,Pasarsenen,295,1,SH_0024
+R_Kertajaya,G26_HARIAN,T26_296,Surabaya Pasarturi,296,0,SH_0021
+R_Kertanegara,G26_HARIAN,T26_187,Purwokerto,187,1,SH_0065
+R_Kertanegara,G26_HARIAN,T26_188,Malang,188,0,SH_0066
+R_Kutojaya_Selatan,G26_HARIAN,T26_325,Kiaracondong,325,1,SH_0129
+R_Kutojaya_Selatan,G26_HARIAN,T26_326,Kutoarjo,326,0,SH_0130
+R_Lodaya,G26_HARIAN,T26_105,Bandung,105,1,SH_0015
+R_Lodaya,G26_HARIAN,T26_106,Solobalapan,106,0,SH_0016
+R_Lodaya,G26_HARIAN,T26_107,Bandung,107,1,SH_0015
+R_Lodaya,G26_HARIAN,T26_108,Solobalapan,108,0,SH_0016
+R_Logawa,G26_HARIAN,T26_292_293,Purwokerto,292/293,1,SH_G26_J_292_293
+R_Logawa,G26_HARIAN,T26_294_291,Ketapang,294/291,0,SH_G26_J_294_291
+R_Madiun_Jaya,G26_HARIAN,T26_181,Pasarsenen,181,1,SH_0047
+R_Madiun_Jaya,G26_HARIAN,T26_182,Madiun,182,0,SH_G26_012
+R_Majapahit,G26_HARIAN,T26_285,Pasarsenen,285,1,SH_0107
+R_Majapahit,G26_HARIAN,T26_286,Malang,286,0,SH_0108
+R_Malabar,G26_HARIAN,T26_85,Bandung,85,1,SH_0009
+R_Malabar,G26_HARIAN,T26_86,Malang,86,0,SH_0010
+R_Malabar,G26_HARIAN,T26_87,Bandung,87,1,SH_0009
+R_Malabar,G26_HARIAN,T26_88,Malang,88,0,SH_0010
+R_Malioboro_Ekspres,G26_HARIAN,T26_189,Purwokerto,189,1,SH_0065
+R_Malioboro_Ekspres,G26_HARIAN,T26_190,Malang,190,0,SH_0066
+R_Manahan,G26_HARIAN,T26_59,Gambir,59,1,SH_0005
+R_Manahan,G26_HARIAN,T26_60,Solobalapan,60,0,SH_0006
+R_Manahan,G26_HARIAN,T26_61,Gambir,61,1,SH_0005
+R_Manahan,G26_HARIAN,T26_62,Solobalapan,62,0,SH_0006
+R_Mataram,G26_HARIAN,T26_185,Pasarsenen,185,1,SH_0013
+R_Mataram,G26_HARIAN,T26_186,Solobalapan,186,0,SH_0014
+R_Matarmaja,G26_HARIAN,T26_287,Pasarsenen,287,1,SH_0107
+R_Matarmaja,G26_HARIAN,T26_288,Malang,288,0,SH_0108
+R_Menoreh,G26_HARIAN,T26_209,Pasarsenen,209,1,SH_0069
+R_Menoreh,G26_HARIAN,T26_210,Semarang Tawang,210,0,SH_0070
+R_Menoreh,G26_HARIAN,T26_211,Pasarsenen,211,1,SH_0069
+R_Mutiara_Selatan,G26_HARIAN,T26_95,Bandung,95,1,SH_0011
+R_Mutiara_Selatan,G26_HARIAN,T26_96,Surabayagubeng,96,0,SH_0012
+R_Mutiara_Timur,G26_HARIAN,T26_263,Ketapang,263,1,SH_0049
+R_Mutiara_Timur,G26_HARIAN,T26_264,Surabaya Pasarturi,264,0,SH_0050
+R_Mutiara_Timur,G26_FAKULTATIF,T26_277F,Ketapang,277F,1,SH_0060
+R_Mutiara_Timur,G26_FAKULTATIF,T26_278F,Surabayagubeng,278F,0,SH_0061
+R_Pandalungan,G26_HARIAN,T26_42_43,Jember,42/43,0,SH_G26_J_42_43
+R_Pandalungan,G26_HARIAN,T26_44_41,Gambir,44/41,1,SH_G26_J_44_41
+R_Pandalungan,G26_HARIAN,T26_46_47,Jember,46/47,0,SH_G26_J_46_47
+R_Pandalungan,G26_HARIAN,T26_48_45,Gambir,48/45,1,SH_G26_J_48_45
+R_Pandanwangi,G26_HARIAN,T26_507,Ketapang,507,1,SH_0183
+R_Pandanwangi,G26_HARIAN,T26_508,Jember,508,0,SH_0184
+R_Pandanwangi,G26_HARIAN,T26_509,Ketapang,509,1,SH_0183
+R_Pandanwangi,G26_HARIAN,T26_510,Jember,510,0,SH_0184
+R_Papandayan,G26_HARIAN,T26_129,Gambir,129,1,SH_0043
+R_Papandayan,G26_HARIAN,T26_130,Garut,130,0,SH_0044
+R_Parahyangan,G26_HARIAN,T26_131,Gambir,131,1,SH_0045
+R_Parahyangan,G26_HARIAN,T26_132,Bandung,132,0,SH_0046
+R_Parahyangan,G26_HARIAN,T26_133,Gambir,133,1,SH_0045
+R_Parahyangan,G26_HARIAN,T26_134,Bandung,134,0,SH_0046
+R_Parahyangan,G26_HARIAN,T26_135,Gambir,135,1,SH_0045
+R_Parahyangan,G26_HARIAN,T26_136,Bandung,136,0,SH_0046
+R_Parahyangan,G26_HARIAN,T26_137,Gambir,137,1,SH_0045
+R_Parahyangan,G26_HARIAN,T26_138,Bandung,138,0,SH_0046
+R_Parahyangan,G26_HARIAN,T26_139,Gambir,139,1,SH_0045
+R_Parahyangan,G26_HARIAN,T26_140,Bandung,140,0,SH_0046
+R_Parahyangan_Fakultatif,G26_FAKULTATIF,T26_141F,Gambir,141F,1,SH_0045
+R_Parahyangan_Fakultatif,G26_FAKULTATIF,T26_142F,Bandung,142F,0,SH_0046
+R_Pasundan,G26_HARIAN,T26_309,Kiaracondong,309,1,SH_0119
+R_Pasundan,G26_HARIAN,T26_310,Surabayagubeng,310,0,SH_0120
+R_Probowangi,G26_HARIAN,T26_331,Ketapang,331,1,SH_0060
+R_Probowangi,G26_HARIAN,T26_332,Surabayagubeng,332,0,SH_0061
+R_Progo,G26_HARIAN,T26_299,Pasarsenen,299,1,SH_0029
+R_Progo,G26_HARIAN,T26_300,Lempuyangan,300,0,SH_0030
+R_Purwojaya,G26_FAKULTATIF,T26_64F_65F,Cilacap,64F/65F,0,SH_G26_J_64F_65F
+R_Purwojaya,G26_HARIAN,T26_66_63,Gambir,66/63,1,SH_G26_J_66_63
+R_Purwojaya,G26_HARIAN,T26_68_69,Cilacap,68/69,0,SH_G26_J_68_69
+R_Purwojaya,G26_FAKULTATIF,T26_70F_67F,Gambir,70F/67F,1,SH_G26_J_70F_67F
+R_Purwojaya,G26_FAKULTATIF,T26_72F_73F,Cilacap,72F/73F,0,SH_G26_J_72F_73F
+R_Purwojaya,G26_FAKULTATIF,T26_74F_71F,Gambir,74F/71F,1,SH_G26_J_74F_71F
+R_Ranggajati,G26_HARIAN,T26_168_169,Cirebon,168/169,1,SH_G26_J_168_169
+R_Ranggajati,G26_HARIAN,T26_170_167,Jember,170/167,0,SH_G26_J_170_167
+R_Sancaka,G26_HARIAN,T26_109,Yogyakarta,109,1,SH_0017
+R_Sancaka,G26_HARIAN,T26_110,Surabayagubeng,110,0,SH_0018
+R_Sancaka,G26_HARIAN,T26_111,Yogyakarta,111,1,SH_0017
+R_Sancaka,G26_HARIAN,T26_112,Surabayagubeng,112,0,SH_0018
+R_Sancaka,G26_HARIAN,T26_113,Yogyakarta,113,1,SH_0017
+R_Sancaka,G26_HARIAN,T26_114,Surabayagubeng,114,0,SH_0018
+R_Sancaka,G26_FAKULTATIF,T26_115F,Yogyakarta,115F,1,SH_0017
+R_Sancaka,G26_FAKULTATIF,T26_116F,Surabayagubeng,116F,0,SH_0018
+R_Sancaka_Utara,G26_FAKULTATIF,T26_215F_216F_217F,Cilacap,215F/216F/217F,1,SH_G26_J_215F_216F_217F
+R_Sancaka_Utara,G26_FAKULTATIF,T26_218F_219F_220F,Surabaya Pasarturi,218F/219F/220F,0,SH_G26_J_218F_219F_220F
+R_Sawunggalih,G26_HARIAN,T26_199,Pasarsenen,199,1,SH_0033
+R_Sawunggalih,G26_HARIAN,T26_200,Kutoarjo,200,0,SH_0034
+R_Sawunggalih,G26_HARIAN,T26_201,Pasarsenen,201,1,SH_0033
+R_Sawunggalih,G26_HARIAN,T26_202,Kutoarjo,202,0,SH_0034
+R_Sawunggalih,G26_HARIAN,T26_203,Pasarsenen,203,1,SH_0033
+R_Sawunggalih,G26_HARIAN,T26_204,Kutoarjo,204,0,SH_0034
+R_Sembrani,G26_HARIAN,T26_55,Gambir,55,1,SH_0310
+R_Sembrani,G26_HARIAN,T26_56,Surabaya Pasarturi,56,0,SH_0311
+R_Sembrani,G26_HARIAN,T26_57,Gambir,57,1,SH_0310
+R_Sembrani,G26_HARIAN,T26_58,Surabaya Pasarturi,58,0,SH_0311
+R_Senja_Utama_Solo,G26_HARIAN,T26_183,Pasarsenen,183,1,SH_0013
+R_Senja_Utama_Yk,G26_HARIAN,T26_195,Pasarsenen,195,1,SH_0031
+R_Senja_Utama_Yk,G26_HARIAN,T26_196,Yogyakarta,196,0,SH_0032
+R_Serayu,G26_HARIAN,T26_318_319,Purwokerto,318/319,0,SH_G26_J_318_319
+R_Serayu,G26_HARIAN,T26_320_317,Pasarsenen,320/317,1,SH_G26_J_320_317
+R_Serayu,G26_HARIAN,T26_322_323,Purwokerto,322/323,0,SH_G26_J_322_323
+R_Serayu,G26_HARIAN,T26_324_321,Pasarsenen,324/321,1,SH_G26_J_324_321
+R_Siliwangi,G26_HARIAN,T26_351,Sukabumi,351,1,SH_0145
+R_Siliwangi,G26_HARIAN,T26_352,Cipatat,352,0,SH_0146
+R_Siliwangi,G26_HARIAN,T26_353,Sukabumi,353,1,SH_0145
+R_Siliwangi,G26_HARIAN,T26_354,Cipatat,354,0,SH_0146
+R_Siliwangi,G26_HARIAN,T26_355,Sukabumi,355,1,SH_0145
+R_Siliwangi,G26_HARIAN,T26_356,Cipatat,356,0,SH_0146
+R_Singasari,G26_HARIAN,T26_149,Pasarsenen,149,1,SH_0051
+R_Singasari,G26_HARIAN,T26_150,Blitar,150,0,SH_G26_017
+R_Sri_Tanjung,G26_HARIAN,T26_312_313,Ketapang,312/313,0,SH_G26_J_312_313
+R_Sri_Tanjung,G26_HARIAN,T26_314_311,Lempuyangan,314/311,1,SH_G26_J_314_311
+R_Taksaka,G26_HARIAN,T26_29,Gambir,29,1,SH_0321
+R_Taksaka,G26_HARIAN,T26_30,Yogyakarta,30,0,SH_0322
+R_Taksaka,G26_HARIAN,T26_31,Gambir,31,1,SH_0321
+R_Taksaka,G26_HARIAN,T26_32,Yogyakarta,32,0,SH_0322
+R_Taksaka,G26_HARIAN,T26_33,Gambir,33,1,SH_0321
+R_Taksaka,G26_HARIAN,T26_34,Yogyakarta,34,0,SH_0322
+R_Tawang_Jaya,G26_HARIAN,T26_301,Pasarsenen,301,1,SH_0111
+R_Tawang_Jaya,G26_HARIAN,T26_302,Semarang Poncol,302,0,SH_0112
+R_Tawangalun,G26_HARIAN,T26_328_329,Ketapang,328/329,0,SH_G26_J_328_329
+R_Tawangalun,G26_HARIAN,T26_330_327,Malangkotalama,330/327,1,SH_G26_J_330_327
+R_Tawangjaya_Premium,G26_HARIAN,T26_212,Semarang Tawang,212,0,SH_0070
+R_Tawangjaya_Premium,G26_HARIAN,T26_213,Pasarsenen,213,1,SH_0069
+R_Tawangjaya_Premium,G26_HARIAN,T26_214,Semarang Tawang,214,0,SH_0070
+R_Tegal_Bahari,G26_HARIAN,T26_225,Pasarsenen,225,1,SH_0084
+R_Tegal_Bahari,G26_HARIAN,T26_226,Tegal,226,0,SH_0085
+R_Turangga,G26_HARIAN,T26_11,Bandung,11,1,SH_0011
+R_Turangga,G26_HARIAN,T26_12,Surabayagubeng,12,0,SH_0012
+R_Wijaya_Kusuma,G26_HARIAN,T26_172_173,Ketapang,172/173,0,SH_G26_J_172_173
+R_Wijaya_Kusuma,G26_HARIAN,T26_174_171,Cilacap,174/171,1,SH_G26_J_174_171

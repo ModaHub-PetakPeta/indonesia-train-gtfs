@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
+MRTJ,PT MRT Jakarta (Perseroda),https://jakartamrt.co.id,Asia/Jakarta,id,1500332,https://jakartamrt.co.id/id/tarif,info@jakartamrt.co.id

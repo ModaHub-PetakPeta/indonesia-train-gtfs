@@ -1,0 +1,2 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color,route_sort_order
+LRTS_lrt_sumsel_1,lrt_sumsel,1,LRT Palembang (DJKA -> Bandara),LRT Sumatera Selatan Lin Palembang,0,1D3C78,FFFFFF,0

@@ -1,0 +1,2 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+LRT_JAKARTA,LRT_JKT,LRT Jakarta,Kelapa Gading - Manggarai,0,E50012,FFFFFF

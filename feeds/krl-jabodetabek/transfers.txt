@@ -1,0 +1,6 @@
+from_stop_id,to_stop_id,transfer_type,min_transfer_time
+ST_11179200351,ST_11179200351,2,300
+ST_kampungbandan,ST_kampungbandan,2,300
+ST_4963295116,ST_4963295116,2,300
+ST_4836555990,ST_4836555990,2,300
+ST_4797813240,ST_4797813240,2,300

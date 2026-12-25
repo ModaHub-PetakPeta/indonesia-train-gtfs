@@ -1,0 +1,25 @@
+stop_id,stop_name,stop_lat,stop_lon,zone_id,stop_code,stop_desc,location_type,parent_station,stop_url,wheelchair_boarding
+ST_LJ_PEGANGSAAN_DUA,Kelapa Gading,-6.1549661,106.9138238,ST_LJ_PEGANGSAAN_DUA,,,0,OSM_STATION_ST_LJ_PEGANGSAAN_DUA,,0
+ST_LJ_BOULEVARD_UTARA,Boulevard Utara,-6.159434856989287,106.90603441380601,ST_LJ_BOULEVARD_UTARA,,,0,OSM_STATION_ST_LJ_BOULEVARD_UTARA,,0
+ST_LJ_BOULEVARD_SELATAN,Boulevard Selatan,-6.1690899,106.89999881004591,ST_LJ_BOULEVARD_SELATAN,,,0,OSM_STATION_ST_LJ_BOULEVARD_SELATAN,,0
+ST_LJ_PULOMAS,Pulomas,-6.1773157,106.8934018,ST_LJ_PULOMAS,,,0,OSM_STATION_ST_LJ_PULOMAS,,0
+ST_LJ_EQUESTRIAN,Equestrian,-6.184080,106.8913001,ST_LJ_EQUESTRIAN,,,0,OSM_STATION_ST_LJ_EQUESTRIAN,,0
+ST_LJ_VELODROME,Velodrome,-6.1921305,106.8912038,ST_LJ_VELODROME,,,0,OSM_STATION_ST_LJ_VELODROME,,0
+OSM_STATION_ST_LJ_PEGANGSAAN_DUA,Kelapa Gading,-6.1574335,106.9142078,,OSM:5984702931,Station point from OpenStreetMap node 5984702931 (Kelapa Gading).,1,,https://www.openstreetmap.org/node/5984702931,0
+OSM_STATION_ST_LJ_BOULEVARD_UTARA,Boulevard Utara,-6.1594366,106.9059815,,OSM:5984702926,Station point from OpenStreetMap node 5984702926.,1,,https://www.openstreetmap.org/node/5984702926,0
+OSM_STATION_ST_LJ_BOULEVARD_SELATAN,Boulevard Selatan,-6.1689933,106.9000145,,OSM:5984702927,Station point from OpenStreetMap node 5984702927.,1,,https://www.openstreetmap.org/node/5984702927,0
+OSM_STATION_ST_LJ_PULOMAS,Pulomas,-6.1773105,106.8933929,,OSM:5984702928,Station point from OpenStreetMap node 5984702928.,1,,https://www.openstreetmap.org/node/5984702928,0
+OSM_STATION_ST_LJ_EQUESTRIAN,Equestrian,-6.1840567,106.8912789,,OSM:5984702929,Station point from OpenStreetMap node 5984702929.,1,,https://www.openstreetmap.org/node/5984702929,0
+OSM_STATION_ST_LJ_VELODROME,Velodrome,-6.1921316,106.8911771,,OSM:5984702930,Station point from OpenStreetMap node 5984702930.,1,,https://www.openstreetmap.org/node/5984702930,0
+OSM_ENTRANCE_11251026808,Pintu masuk · Pulomas,-6.1767764,106.8935621,,,,2,OSM_STATION_ST_LJ_PULOMAS,,0
+OSM_ENTRANCE_11251026809,Pintu masuk · Pulomas,-6.1774157,106.8931069,,,,2,OSM_STATION_ST_LJ_PULOMAS,,0
+ST_LJ_RAWAMANGUN,Rawamangun,-6.1931386,106.8825053,ST_LJ_RAWAMANGUN,,,0,OSM_STATION_ST_LJ_RAWAMANGUN,,0
+OSM_STATION_ST_LJ_RAWAMANGUN,Rawamangun,-6.1931386,106.8825053,,,"Station point from OpenStreetMap node 11179200355. Fase 1B, melayani penumpang.",1,,https://www.openstreetmap.org/node/11179200355,0
+ST_LJ_PRAMUKA,Pramuka,-6.1920199,106.870883,ST_LJ_PRAMUKA,,,0,OSM_STATION_ST_LJ_PRAMUKA,,0
+OSM_STATION_ST_LJ_PRAMUKA,Pramuka,-6.1920001,106.870889,,,"Station point from OpenStreetMap node 11179200354. Fase 1B, melayani penumpang sejak 11 Nov 2026.",1,,https://www.openstreetmap.org/node/11179200354,0
+ST_LJ_MATRAMAN,Matraman,-6.1950832,106.8599612,ST_LJ_MATRAMAN,,,0,OSM_STATION_ST_LJ_MATRAMAN,,0
+OSM_STATION_ST_LJ_MATRAMAN,Matraman,-6.1950767,106.8599826,,,"Station point from OpenStreetMap node 11179200353. Fase 1B, belum melayani penumpang (per 14 Nov 2026): kereta melintas tanpa naik/turun.",1,,https://www.openstreetmap.org/node/11179200353,0
+ST_LJ_PROKLAMASI,Proklamasi,-6.2021164,106.8502137,ST_LJ_PROKLAMASI,,,0,OSM_STATION_ST_LJ_PROKLAMASI,,0
+OSM_STATION_ST_LJ_PROKLAMASI,Proklamasi,-6.2021164,106.8502137,,,"Station point from OpenStreetMap node 11179200352. Fase 1B, belum melayani penumpang (per 14 Nov 2026): kereta melintas tanpa naik/turun.",1,,https://www.openstreetmap.org/node/11179200352,0
+ST_LJ_MANGGARAI,Manggarai,-6.2086520,106.845690,ST_LJ_MANGGARAI,,,0,OSM_STATION_ST_LJ_MANGGARAI,,0
+OSM_STATION_ST_LJ_MANGGARAI,Manggarai,-6.2086537,106.845668,,,"Station point from OpenStreetMap node 11179200351. Fase 1B, melayani penumpang.",1,,https://www.openstreetmap.org/node/11179200351,0

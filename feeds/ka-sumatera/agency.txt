@@ -1,0 +1,3 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+kai_sumatra,PT Kereta Api Indonesia (Persero),https://www.kai.id/,Asia/Jakarta,id
+kai_bandara_medan,PT Railink,https://kai.id/,Asia/Jakarta,id

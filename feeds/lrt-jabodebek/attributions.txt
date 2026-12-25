@@ -1,0 +1,5 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+UPD20261103_0,,"LRT Jabodebek (KAI): Jadwal Keberangkatan resmi, diambil 3 Nov 2026 [jam berangkat per stasiun, hari biasa dan libur]",1,1,0,https://lrtjabodebek.kai.id/jadwal-keberangkatan
+UPD20261214_0,,"LRT Jabodebek (KAI): Informasi Tarif resmi, diambil 14 Des 2026 [tarif per pasangan stasiun, jam sibuk dan luar jam sibuk]",1,1,0,https://lrtjabodebek.kai.id/informasi-tarif
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

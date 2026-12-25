@@ -1,0 +1,7 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+UPD20261114_0,LRT_JAKARTA,"Journalarta 18 Sep 2026 dan Dishub DKI (Media Indonesia, Jawapos): Pramuka, Matraman, Proklamasi belum dibuka, kereta melintas; Pramuka dibuka 11 Nov 2026 (Kompas). Matraman dan Proklamasi tanpa naik/turun, cek pemilik 14 Nov 2026",1,0,0,https://journalarta.com/news/2026/09/18/3-stasiun-lrt-kelapa-gading-manggarai-belum-beroperasi-ini-alasannya/
+UPD20261103_0,LRT_JAKARTA,"LRT Jakarta: Jadwal Kereta resmi, diambil 11 Nov 2026 [jam berangkat per stasiun, headway 12 menit, Kelapa Gading - Manggarai 05.30-22.00]",1,1,0,https://www.lrtjakarta.co.id/schedule
+UPD20261021_0,LRT_JAKARTA,"Kompas 10 Sep 2026: LRT Jakarta Velodrome-Manggarai [stasiun fase 1B, waktu tempuh 28 menit, jam uji coba]",1,0,0,https://megapolitan.kompas.com/read/2026/09/10/16552761/rute-baru-lrt-jakarta-velodrome-manggarai-mulai-beroperasi-ini-5
+UPD20261021_1,LRT_JAKARTA,"Transport for Jakarta (FDTJ): Peta Integrasi Transportasi Umum Jakarta 2026-08c [rute Kelapa Gading - Manggarai, nama Kelapa Gading]",1,0,0,https://transportforjakarta.or.id/wp-content/uploads/2026/09/2026-08c-Peta-Integrasi-Jakarta-FDTJ-Web-3.pdf
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com
