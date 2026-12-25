@@ -1,1 +1,3 @@
 feeds/**/*.txt -text
+docs/data/*.json -diff linguist-generated
+docs/vendor/** linguist-vendored

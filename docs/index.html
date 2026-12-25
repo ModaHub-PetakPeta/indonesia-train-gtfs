@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Indonesian trains on a live timetable map | ModaHub by PetakPeta</title>
+<meta name="description" content="Watch MRT, LRT, commuter and intercity trains in Java, Sumatra and Sulawesi move by their timetables. Built from open GTFS data by ModaHub by PetakPeta.">
+<link rel="canonical" href="https://modahub-petakpeta.github.io/indonesia-train-gtfs/">
+<meta property="og:title" content="Indonesian trains on a live timetable map">
+<meta property="og:description" content="MRT, LRT, commuter and intercity trains moving by their timetables. Open GTFS data by ModaHub by PetakPeta.">
+<meta property="og:image" content="https://modahub-petakpeta.github.io/indonesia-train-gtfs/preview.jpg">
+<meta property="og:url" content="https://modahub-petakpeta.github.io/indonesia-train-gtfs/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#172321">
+<link rel="icon" href="modahub.png">
+<link rel="preload" href="vendor/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>Indonesian trains, by the timetable</h1>
+    <p>Positions are calculated from timetables, not GPS.</p>
+  </div>
+  <nav aria-label="Links">
+    <a class="main" href="https://modahub.petakpeta.com"><img src="modahub.png" alt="" width="22" height="22">Open ModaHub</a>
+    <a href="https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs">Get the data on GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <div id="map" aria-label="Map of running trains"></div>
+  <canvas id="trains" aria-hidden="true"></canvas>
+  <div id="tip" hidden></div>
+
+  <div class="areas" role="group" aria-label="Go to area">
+    <button data-area="jakarta"><span class="wide">Greater </span>Jakarta</button>
+    <button data-area="java">Java</button>
+    <button data-area="sumatra">Sumatra</button>
+    <button data-area="sulawesi"><span class="wide">South </span>Sulawesi</button>
+  </div>
+
+  <aside id="panel" aria-label="Trains">
+    <button id="toggle" aria-expanded="false" aria-controls="panel-body"><b id="count">…</b> <span id="count-label">trains running</span></button>
+    <div id="panel-body">
+      <section id="browse">
+        <div class="filters">
+          <label>Train, number or station
+            <input id="search" type="search" autocomplete="off" placeholder="Argo Bromo, 1120, Manggarai">
+          </label>
+          <label>Show
+            <select id="feed"><option value="">All trains</option></select>
+          </label>
+        </div>
+        <ul id="list"></ul>
+        <p id="empty" hidden></p>
+      </section>
+      <section id="detail" hidden>
+        <button id="back">Back to all trains</button>
+        <h2 id="d-name"></h2>
+        <p id="d-trip"></p>
+        <p id="d-status" aria-live="off"></p>
+        <div class="actions">
+          <button id="follow" aria-pressed="false">Follow train</button>
+          <a id="d-link">Route page on ModaHub</a>
+        </div>
+        <ol id="d-stops"></ol>
+        <p id="d-zone"></p>
+      </section>
+    </div>
+  </aside>
+  <p id="notice" role="status">Loading timetables…</p>
+</main>
+
+<footer>
+  <div class="clock">
+    <output id="time">--:--</output>
+    <label class="date"><span class="sr">Date</span><input id="date" type="date" min="2026-12-01" max="2027-12-31"></label>
+  </div>
+  <div class="controls">
+    <button id="play">Pause</button>
+    <div class="speeds" role="group" aria-label="Speed">
+      <button data-speed="1">1×</button><button data-speed="60">60×</button><button data-speed="300">300×</button>
+    </div>
+    <button id="now">Now</button>
+  </div>
+  <div class="day">
+    <canvas id="chart" aria-hidden="true"></canvas>
+    <input id="scrub" type="range" min="0" max="86399" step="60" value="0" aria-label="Time of day">
+    <div class="hours" aria-hidden="true"><span>00</span><span>03</span><span>06</span><span>09</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24</span></div>
+    <p class="caption">Trains running through the day (WIB)</p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+<noscript>This map needs JavaScript. The data is at https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs</noscript>
+</body>
+</html>

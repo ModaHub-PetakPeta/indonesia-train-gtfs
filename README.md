@@ -2,6 +2,12 @@
 
 Timetables, stations and track geometry for metro, light rail, commuter rail and intercity trains in Indonesia, in GTFS format. Compiled by [ModaHub by PetakPeta](https://modahub.petakpeta.com).
 
+[![Trains moving across Java and Greater Jakarta by their timetables](docs/demo.gif)](https://modahub-petakpeta.github.io/indonesia-train-gtfs/)
+
+**[Open the live map](https://modahub-petakpeta.github.io/indonesia-train-gtfs/)** to watch the trains in these feeds move. Positions are calculated from the timetables, not GPS.
+
+**Planning a trip?** Use [ModaHub](https://modahub.petakpeta.com), the full app with buses, trains, fares and directions across Indonesia.
+
 > **These feeds are unofficial.** Check the operator's announcements before you travel.
 
 ## Feeds
@@ -35,6 +41,17 @@ ModaHub by PetakPeta collects and checks this data and shares it for free. If it
 - **For the latest version:** use `https://modahub.petakpeta.com/gtfs/<feed-name>.zip`. This repository is a copy made on 25 December 2026.
 
 All nine feeds were checked with [GTFS Validator](https://github.com/MobilityData/gtfs-validator) 7.1.0 on 25 December 2026. It found no errors. Some feeds have minor warnings, such as long route names.
+
+## Live map
+
+The map in [`docs/`](docs/) is a static page with no server or API key. To run your own copy:
+
+```bash
+python3 scripts/build_demo.py          # feeds/ -> docs/data/trains.json
+python3 -m http.server 8000 -d docs    # then open http://localhost:8000
+```
+
+Fork it, swap the feeds or change the style. Keep the data credit visible (see [Licence and credit](#licence-and-credit)). The basemap comes from [OpenFreeMap](https://openfreemap.org).
 
 ## What is in each feed
 
@@ -91,6 +108,8 @@ The data is licensed under the [Open Database License (ODbL) 1.0](LICENSE). You 
 Suggested credit:
 
 > MRT Jakarta data: ModaHub by PetakPeta (modahub.petakpeta.com) and © OpenStreetMap contributors, ODbL 1.0.
+
+The code of the live map is under the [MIT licence](docs/LICENSE).
 
 Operator names and logos belong to their owners.
 
