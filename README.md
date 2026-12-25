@@ -100,10 +100,7 @@ Tracks, station positions and entrances come from OpenStreetMap. Each feed page 
 
 ## Licence and credit
 
-The data is licensed under the [Open Database License (ODbL) 1.0](LICENSE). You may use, change and share it, commercially too, if you:
-
-1. credit the source where your users can see it;
-2. share derived databases under the same licence.
+The data is licensed under the [Open Database License (ODbL) 1.0](LICENSE).
 
 Suggested credit:
 
