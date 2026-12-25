@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "Jika memakai data ini, mohon cantumkan sumbernya. / If you use this data, please cite it."
+message: "If you use this data, please cite it."
 type: dataset
 title: "Indonesia Train GTFS"
 authors:
   - name: "ModaHub by PetakPeta"
     website: "https://modahub.petakpeta.com"
     email: team.petakpeta@gmail.com
-version: "2026.12.25"
+version: "2026.12.25.1"
 date-released: 2026-12-25
 license: ODbL-1.0
 url: "https://modahub.petakpeta.com"

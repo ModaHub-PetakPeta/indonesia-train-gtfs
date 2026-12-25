@@ -1,0 +1,8 @@
+fare_id,price,currency_type,payment_method,transfers,agency_id
+KAS_2000,2000,IDR,1,0,ka_sulsel
+KAS_3000,3000,IDR,1,0,ka_sulsel
+KAS_4000,4000,IDR,1,0,ka_sulsel
+KAS_6000,6000,IDR,1,0,ka_sulsel
+KAS_7000,7000,IDR,1,0,ka_sulsel
+KAS_10000,10000,IDR,1,0,ka_sulsel
+KAS_12000,12000,IDR,1,0,ka_sulsel

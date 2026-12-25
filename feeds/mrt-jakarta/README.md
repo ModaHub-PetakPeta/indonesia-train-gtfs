@@ -1,43 +1,42 @@
 # MRT Jakarta
 
+Data version `modahub-20261030-5a529d00`, valid 1 January 2026 to 31 December 2027. [Download the zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/mrt-jakarta.zip) or go back to [all feeds](../../README.md).
 
-Versi data `modahub-20261030-5a529d00`, berlaku 1 Januari 2026 sampai 31 Desember 2027. [Unduh zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/mrt-jakarta.zip) atau kembali ke [daftar semua feed](../../README.md).
-
-## Ringkasan
+## Summary
 
 - Operator: PT MRT Jakarta (Perseroda)
-- 1 rute dan 13 stasiun yang melayani naik-turun, dengan 60 pintu masuk
-- 285 perjalanan pada hari kerja dan 219 pada hari Minggu, dihitung satu arah
-- Data tarif: ada
+- 1 route and 13 stations open to passengers, with 60 entrances
+- 285 one-way trips on weekdays and 219 on Sundays
+- Fares included: yes
 
-## Rute
+## Routes
 
-| Rute | Stasiun ujung | Perjalanan hari kerja | Perjalanan Minggu |
+| Route | End stations | Weekday trips | Sunday trips |
 |---|---|--:|--:|
 | M1: Jalur Utara-Selatan (Lebak Bulus - Bundaran HI) | Bundaran HI Bank Jakarta – Lebak Bulus Bank Syariah Indonesia; Blok M BCA – Lebak Bulus Bank Syariah Indonesia; Blok M BCA – Bundaran HI Bank Jakarta | 285 | 219 |
 
-## Isi berkas
+## Files
 
-| Berkas | Isi | Baris data |
+| File | Contents | Rows |
 |---|---|--:|
-| [agency.txt](agency.txt) | Operator | 1 |
-| [stops.txt](stops.txt) | Stasiun, peron, dan pintu masuk beserta koordinat | 86 |
-| [routes.txt](routes.txt) | Daftar lintas atau nama KA | 1 |
-| [trips.txt](trips.txt) | Setiap perjalanan kereta | 504 |
-| [stop_times.txt](stop_times.txt) | Jam datang dan berangkat di tiap stasiun | 6.528 |
-| [calendar.txt](calendar.txt) | Hari operasi | 2 |
-| [shapes.txt](shapes.txt) | Garis rel untuk digambar di peta | 377 |
-| [fare_attributes.txt](fare_attributes.txt) | Harga tiket | 12 |
-| [fare_rules.txt](fare_rules.txt) | Aturan pemakaian harga tiket | 156 |
-| [feed_info.txt](feed_info.txt) | Penerbit, masa berlaku, dan versi data | 1 |
-| [attributions.txt](attributions.txt) | Sumber data | 5 |
-| [README.txt](README.txt) | Catatan khusus feed ini | - |
-| [LICENSE.txt](LICENSE.txt) | Lisensi | - |
+| [agency.txt](agency.txt) | Operators | 1 |
+| [stops.txt](stops.txt) | Stations, platforms and entrances with coordinates | 86 |
+| [routes.txt](routes.txt) | Lines or named trains | 1 |
+| [trips.txt](trips.txt) | Every train trip | 504 |
+| [stop_times.txt](stop_times.txt) | Arrival and departure times at each station | 6,528 |
+| [calendar.txt](calendar.txt) | Operating days | 2 |
+| [shapes.txt](shapes.txt) | Track geometry for drawing on a map | 377 |
+| [fare_attributes.txt](fare_attributes.txt) | Ticket prices | 12 |
+| [fare_rules.txt](fare_rules.txt) | Which price applies to which trip | 156 |
+| [feed_info.txt](feed_info.txt) | Publisher, validity dates and data version | 1 |
+| [attributions.txt](attributions.txt) | Data sources | 5 |
+| [README.txt](README.txt) | Notes on this feed (in Indonesian) | - |
+| [LICENSE.txt](LICENSE.txt) | Licence | - |
 
-## Sumber
+## Sources
 
-- [MRT Jakarta: jadwal keberangkatan resmi [jam berangkat tiap stasiun, hari biasa dan libur; dicocokkan 21 Des 2026]](https://jakartamrt.co.id/jadwal-keberangkatan)
-- [Transport for Jakarta (FDTJ): Peta Integrasi Transportasi Umum Jakarta 2026-08c [nama hak penamaan stasiun]](https://transportforjakarta.or.id/wp-content/uploads/2026/09/2026-08c-Peta-Integrasi-Jakarta-FDTJ-Web-3.pdf)
-- [ANTARA: Visa Indonesia pegang hak penamaan stasiun MRT Blok A](https://www.antaranews.com/berita/5688779/visa-indonesia-pegang-hak-penamaan-stasiun-mrt-blok-a)
-- [© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]](https://www.openstreetmap.org/copyright)
-- [ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]](https://modahub.petakpeta.com)
+- [MRT Jakarta: official departure times](https://jakartamrt.co.id/jadwal-keberangkatan)
+- [Transport for Jakarta (FDTJ): integrated transit map, 2026-08c](https://transportforjakarta.or.id/wp-content/uploads/2026/09/2026-08c-Peta-Integrasi-Jakarta-FDTJ-Web-3.pdf)
+- [ANTARA: naming rights of Blok A station](https://www.antaranews.com/berita/5688779/visa-indonesia-pegang-hak-penamaan-stasiun-mrt-blok-a)
+- [© OpenStreetMap contributors, ODbL 1.0 (tracks, stations, entrances)](https://www.openstreetmap.org/copyright)
+- [ModaHub by PetakPeta (compiler of this feed; estimates where noted)](https://modahub.petakpeta.com)

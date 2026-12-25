@@ -1,0 +1,32 @@
+name: Data error
+description: Report a wrong time, station, route or fare
+title: "[Data] "
+body:
+  - type: dropdown
+    id: feed
+    attributes:
+      label: Feed
+      options:
+        - MRT Jakarta
+        - LRT Jakarta
+        - LRT Jabodebek
+        - LRT South Sumatra (Palembang)
+        - KRL Commuter Line Greater Jakarta
+        - Java intercity and local trains
+        - Soekarno-Hatta Airport Train
+        - Sumatra trains
+        - South Sulawesi trains (Makassar-Parepare)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Name the station, train number or route, and give the correct data.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to an official timetable or announcement, if you have one.

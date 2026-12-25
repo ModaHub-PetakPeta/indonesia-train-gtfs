@@ -1,43 +1,42 @@
 # LRT Jabodebek
 
+Data version `modahub-20261103-9d9f557f`, valid 1 January 2026 to 31 December 2027. [Download the zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/lrt-jabodebek.zip) or go back to [all feeds](../../README.md).
 
-Versi data `modahub-20261103-9d9f557f`, berlaku 1 Januari 2026 sampai 31 Desember 2027. [Unduh zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/lrt-jabodebek.zip) atau kembali ke [daftar semua feed](../../README.md).
-
-## Ringkasan
+## Summary
 
 - Operator: LRT Jabodebek
-- 2 rute dan 18 stasiun yang melayani naik-turun, dengan 13 pintu masuk
-- 430 perjalanan pada hari kerja dan 270 pada hari Minggu, dihitung satu arah
-- Data tarif: ada
+- 2 routes and 18 stations open to passengers, with 13 entrances
+- 430 one-way trips on weekdays and 270 on Sundays
+- Fares included: yes
 
-## Rute
+## Routes
 
-| Rute | Stasiun ujung | Perjalanan hari kerja | Perjalanan Minggu |
+| Route | End stations | Weekday trips | Sunday trips |
 |---|---|--:|--:|
 | Lini Bekasi: Dukuh Atas - Jati Mulya | Dukuh Atas – Jati Mulya | 214 | 136 |
 | Lini Cibubur: Dukuh Atas - Harjamukti | Dukuh Atas – Harjamukti | 216 | 134 |
 
-## Isi berkas
+## Files
 
-| Berkas | Isi | Baris data |
+| File | Contents | Rows |
 |---|---|--:|
-| [agency.txt](agency.txt) | Operator | 1 |
-| [stops.txt](stops.txt) | Stasiun, peron, dan pintu masuk beserta koordinat | 49 |
-| [routes.txt](routes.txt) | Daftar lintas atau nama KA | 2 |
-| [trips.txt](trips.txt) | Setiap perjalanan kereta | 700 |
-| [stop_times.txt](stop_times.txt) | Jam datang dan berangkat di tiap stasiun | 9.100 |
-| [calendar.txt](calendar.txt) | Hari operasi | 3 |
-| [shapes.txt](shapes.txt) | Garis rel untuk digambar di peta | 11.166 |
-| [fare_attributes.txt](fare_attributes.txt) | Harga tiket | 32 |
-| [fare_rules.txt](fare_rules.txt) | Aturan pemakaian harga tiket | 648 |
-| [feed_info.txt](feed_info.txt) | Penerbit, masa berlaku, dan versi data | 1 |
-| [attributions.txt](attributions.txt) | Sumber data | 4 |
-| [README.txt](README.txt) | Catatan khusus feed ini | - |
-| [LICENSE.txt](LICENSE.txt) | Lisensi | - |
+| [agency.txt](agency.txt) | Operators | 1 |
+| [stops.txt](stops.txt) | Stations, platforms and entrances with coordinates | 49 |
+| [routes.txt](routes.txt) | Lines or named trains | 2 |
+| [trips.txt](trips.txt) | Every train trip | 700 |
+| [stop_times.txt](stop_times.txt) | Arrival and departure times at each station | 9,100 |
+| [calendar.txt](calendar.txt) | Operating days | 3 |
+| [shapes.txt](shapes.txt) | Track geometry for drawing on a map | 11,166 |
+| [fare_attributes.txt](fare_attributes.txt) | Ticket prices | 32 |
+| [fare_rules.txt](fare_rules.txt) | Which price applies to which trip | 648 |
+| [feed_info.txt](feed_info.txt) | Publisher, validity dates and data version | 1 |
+| [attributions.txt](attributions.txt) | Data sources | 4 |
+| [README.txt](README.txt) | Notes on this feed (in Indonesian) | - |
+| [LICENSE.txt](LICENSE.txt) | Licence | - |
 
-## Sumber
+## Sources
 
-- [LRT Jabodebek (KAI): Jadwal Keberangkatan resmi, diambil 3 Nov 2026 [jam berangkat per stasiun, hari biasa dan libur]](https://lrtjabodebek.kai.id/jadwal-keberangkatan)
-- [LRT Jabodebek (KAI): Informasi Tarif resmi, diambil 14 Des 2026 [tarif per pasangan stasiun, jam sibuk dan luar jam sibuk]](https://lrtjabodebek.kai.id/informasi-tarif)
-- [© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]](https://www.openstreetmap.org/copyright)
-- [ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]](https://modahub.petakpeta.com)
+- [LRT Jabodebek (KAI): official departure times](https://lrtjabodebek.kai.id/jadwal-keberangkatan)
+- [LRT Jabodebek (KAI): official fares](https://lrtjabodebek.kai.id/informasi-tarif)
+- [© OpenStreetMap contributors, ODbL 1.0 (tracks, stations, entrances)](https://www.openstreetmap.org/copyright)
+- [ModaHub by PetakPeta (compiler of this feed; estimates where noted)](https://modahub.petakpeta.com)

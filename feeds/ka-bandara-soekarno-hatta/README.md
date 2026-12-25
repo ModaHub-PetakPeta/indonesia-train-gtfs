@@ -1,40 +1,39 @@
-# KA Bandara Soekarno-Hatta
+# Soekarno-Hatta Airport Train
 
+Data version `modahub-20261222-918c259e`, valid 1 December 2026 to 31 December 2027. [Download the zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-bandara-soekarno-hatta.zip) or go back to [all feeds](../../README.md).
 
-Versi data `modahub-20261222-918c259e`, berlaku 1 Desember 2026 sampai 31 Desember 2027. [Unduh zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-bandara-soekarno-hatta.zip) atau kembali ke [daftar semua feed](../../README.md).
-
-## Ringkasan
+## Summary
 
 - Operator: PT KAI Commuter
-- 1 rute dan 8 stasiun yang melayani naik-turun
-- 64 perjalanan pada hari kerja dan 64 pada hari Minggu, dihitung satu arah
-- 6 perjalanan fakultatif tersimpan tanpa hari aktif, jadi tidak dihitung di tabel rute. Karena itu ada rute dengan angka 0.
-- Data tarif: tidak ada
+- 1 route and 8 stations open to passengers
+- 64 one-way trips on weekdays and 64 on Sundays
+- 6 optional (fakultatif) trips are stored with no active days and are not counted in the route table, so some routes show 0
+- Fares included: no
 
-## Rute
+## Routes
 
-| Rute | Stasiun ujung | Perjalanan hari kerja | Perjalanan Minggu |
+| Route | End stations | Weekday trips | Sunday trips |
 |---|---|--:|--:|
 | KA Bandara Soetta: Bogor/Manggarai – Bandara Soekarno-Hatta | Bandara Soekarno-Hatta – Manggarai; Bandara Soekarno-Hatta – Bogor | 64 | 64 |
 
-## Isi berkas
+## Files
 
-| Berkas | Isi | Baris data |
+| File | Contents | Rows |
 |---|---|--:|
-| [agency.txt](agency.txt) | Operator | 1 |
-| [stops.txt](stops.txt) | Stasiun, peron, dan pintu masuk beserta koordinat | 8 |
-| [routes.txt](routes.txt) | Daftar lintas atau nama KA | 1 |
-| [trips.txt](trips.txt) | Setiap perjalanan kereta | 70 |
-| [stop_times.txt](stop_times.txt) | Jam datang dan berangkat di tiap stasiun | 432 |
-| [calendar.txt](calendar.txt) | Hari operasi | 2 |
-| [shapes.txt](shapes.txt) | Garis rel untuk digambar di peta | 3.020 |
-| [feed_info.txt](feed_info.txt) | Penerbit, masa berlaku, dan versi data | 1 |
-| [attributions.txt](attributions.txt) | Sumber data | 3 |
-| [README.txt](README.txt) | Catatan khusus feed ini | - |
-| [LICENSE.txt](LICENSE.txt) | Lisensi | - |
+| [agency.txt](agency.txt) | Operators | 1 |
+| [stops.txt](stops.txt) | Stations, platforms and entrances with coordinates | 8 |
+| [routes.txt](routes.txt) | Lines or named trains | 1 |
+| [trips.txt](trips.txt) | Every train trip | 70 |
+| [stop_times.txt](stop_times.txt) | Arrival and departure times at each station | 432 |
+| [calendar.txt](calendar.txt) | Operating days | 2 |
+| [shapes.txt](shapes.txt) | Track geometry for drawing on a map | 3,020 |
+| [feed_info.txt](feed_info.txt) | Publisher, validity dates and data version | 1 |
+| [attributions.txt](attributions.txt) | Data sources | 3 |
+| [README.txt](README.txt) | Notes on this feed (in Indonesian) | - |
+| [LICENSE.txt](LICENSE.txt) | Licence | - |
 
-## Sumber
+## Sources
 
-- [Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 116 Tahun 2026 tentang GAPEKA 2026 Jawa [perjalanan, urutan stasiun henti, jam datang dan berangkat]](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20116%20TAHUN%202026%20GAPEKA%20JAWA.pdf)
-- [© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]](https://www.openstreetmap.org/copyright)
-- [ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]](https://modahub.petakpeta.com)
+- [Directorate General of Railways: decree KP-DJKA 116/2026, GAPEKA 2026 Java (trips, stops, times)](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20116%20TAHUN%202026%20GAPEKA%20JAWA.pdf)
+- [© OpenStreetMap contributors, ODbL 1.0 (tracks, stations, entrances)](https://www.openstreetmap.org/copyright)
+- [ModaHub by PetakPeta (compiler of this feed; estimates where noted)](https://modahub.petakpeta.com)

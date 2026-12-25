@@ -1,19 +1,18 @@
-# KA jarak jauh dan KA lokal Jawa
+# Java intercity and local trains
 
+Data version `modahub-20261222-def923be`, valid 1 December 2026 to 31 December 2027. [Download the zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-jawa.zip) or go back to [all feeds](../../README.md).
 
-Versi data `modahub-20261222-def923be`, berlaku 1 Desember 2026 sampai 31 Desember 2027. [Unduh zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-jawa.zip) atau kembali ke [daftar semua feed](../../README.md).
-
-## Ringkasan
+## Summary
 
 - Operator: PT Kereta Api Indonesia (Persero), PT KAI Commuter
-- 100 rute dan 259 stasiun yang melayani naik-turun
-- 516 perjalanan pada hari kerja dan 516 pada hari Minggu, dihitung satu arah
-- 39 perjalanan fakultatif tersimpan tanpa hari aktif, jadi tidak dihitung di tabel rute. Karena itu ada rute dengan angka 0.
-- Data tarif: tidak ada
+- 100 routes and 259 stations open to passengers
+- 516 one-way trips on weekdays and 516 on Sundays
+- 39 optional (fakultatif) trips are stored with no active days and are not counted in the route table, so some routes show 0
+- Fares included: no
 
-## Rute
+## Routes
 
-| Rute | Stasiun ujung | Perjalanan hari kerja | Perjalanan Minggu |
+| Route | End stations | Weekday trips | Sunday trips |
 |---|---|--:|--:|
 | Airlangga | Pasarsenen – Surabaya Pasarturi | 2 | 2 |
 | Ambarawa Ekspres | Semarang Poncol – Surabaya Pasarturi | 4 | 4 |
@@ -43,7 +42,7 @@ Versi data `modahub-20261222-def923be`, berlaku 1 Desember 2026 sampai 31 Desemb
 | Commuter Line Arjonegoro | Sidoarjo – Surabaya Pasarturi; Babat – Surabaya Pasarturi; Bojonegoro – Surabaya Pasarturi | 9 | 9 |
 | Commuter Line Bandung Raya | Cicalengka – Padalarang; Cicalengka – Purwakarta | 38 | 38 |
 | Commuter Line Blorasura | Cepu – Surabaya Pasarturi | 4 | 4 |
-| Commuter Line Dhoho | Kertosono – Surabayakota; Kertosono – Malang; Blitar – Kertosono; 2 relasi lain | 13 | 13 |
+| Commuter Line Dhoho | Kertosono – Surabayakota; Kertosono – Malang; Blitar – Kertosono; 2 more | 13 | 13 |
 | Commuter Line Garut | Garut – Purwakarta; Cibatu – Padalarang; Garut – Padalarang | 6 | 6 |
 | Commuter Line Jatiluhur | Cikampek – Cikarang | 4 | 4 |
 | Commuter Line Jenggala: Commuter Line Jenggala (Surabaya Pasarturi – Indro) | Indro – Surabaya Pasarturi | 8 | 8 |
@@ -51,7 +50,7 @@ Versi data `modahub-20261222-def923be`, berlaku 1 Desember 2026 sampai 31 Desemb
 | Commuter Line Jenggala: Commuter Line Jenggala (Surabaya Pasarturi – Mojokerto via Krian) | Mojokerto – Surabaya Pasarturi | 4 | 4 |
 | Commuter Line Jenggala: Commuter Line Jenggala (Surabaya Pasarturi – Mojokerto via Sidoarjo) | Mojokerto – Surabaya Pasarturi; Sidoarjo – Surabaya Pasarturi | 7 | 7 |
 | Commuter Line Merak | Merak – Rangkasbitung | 14 | 14 |
-| Commuter Line Penataran | Kertosono – Surabayakota; Blitar – Kertosono; Kertosono – Malang; 2 relasi lain | 13 | 13 |
+| Commuter Line Penataran | Kertosono – Surabayakota; Blitar – Kertosono; Kertosono – Malang; 2 more | 13 | 13 |
 | Commuter Line Supas | Probolinggo – Surabayakota; Pasuruan – Surabayakota | 8 | 8 |
 | Commuter Line Walahar | Cikarang – Purwakarta | 10 | 10 |
 | Commuter Line Yogyakarta | Palur – Yogyakarta | 27 | 27 |
@@ -68,7 +67,7 @@ Versi data `modahub-20261222-def923be`, berlaku 1 Desember 2026 sampai 31 Desemb
 | Jaka Tingkir | Pasarsenen – Solobalapan | 2 | 2 |
 | Jayabaya | Malang – Pasarsenen | 2 | 2 |
 | Jayakarta | Pasarsenen – Surabayagubeng | 2 | 2 |
-| Joglosemarkerto | Solobalapan – Tegal; Cilacap – Yogyakarta; Purwokerto – Solobalapan; 1 relasi lain | 8 | 8 |
+| Joglosemarkerto | Solobalapan – Tegal; Cilacap – Yogyakarta; Purwokerto – Solobalapan; 1 more | 8 | 8 |
 | KA Feeder | Bandung – Padalarang | 66 | 66 |
 | Kahuripan | Blitar – Kiaracondong | 2 | 2 |
 | Kaligung | Semarang Poncol – Tegal; Brebes – Semarang Poncol; Cirebon Prujakan – Semarang Poncol | 8 | 8 |
@@ -116,24 +115,24 @@ Versi data `modahub-20261222-def923be`, berlaku 1 Desember 2026 sampai 31 Desemb
 | Turangga | Bandung – Surabayagubeng | 2 | 2 |
 | Wijaya Kusuma | Cilacap – Ketapang | 2 | 2 |
 
-## Isi berkas
+## Files
 
-| Berkas | Isi | Baris data |
+| File | Contents | Rows |
 |---|---|--:|
-| [agency.txt](agency.txt) | Operator | 2 |
-| [stops.txt](stops.txt) | Stasiun, peron, dan pintu masuk beserta koordinat | 259 |
-| [routes.txt](routes.txt) | Daftar lintas atau nama KA | 100 |
-| [trips.txt](trips.txt) | Setiap perjalanan kereta | 555 |
-| [stop_times.txt](stop_times.txt) | Jam datang dan berangkat di tiap stasiun | 6.432 |
-| [calendar.txt](calendar.txt) | Hari operasi | 2 |
-| [shapes.txt](shapes.txt) | Garis rel untuk digambar di peta | 656.323 |
-| [feed_info.txt](feed_info.txt) | Penerbit, masa berlaku, dan versi data | 1 |
-| [attributions.txt](attributions.txt) | Sumber data | 3 |
-| [README.txt](README.txt) | Catatan khusus feed ini | - |
-| [LICENSE.txt](LICENSE.txt) | Lisensi | - |
+| [agency.txt](agency.txt) | Operators | 2 |
+| [stops.txt](stops.txt) | Stations, platforms and entrances with coordinates | 259 |
+| [routes.txt](routes.txt) | Lines or named trains | 100 |
+| [trips.txt](trips.txt) | Every train trip | 555 |
+| [stop_times.txt](stop_times.txt) | Arrival and departure times at each station | 6,432 |
+| [calendar.txt](calendar.txt) | Operating days | 2 |
+| [shapes.txt](shapes.txt) | Track geometry for drawing on a map | 656,323 |
+| [feed_info.txt](feed_info.txt) | Publisher, validity dates and data version | 1 |
+| [attributions.txt](attributions.txt) | Data sources | 3 |
+| [README.txt](README.txt) | Notes on this feed (in Indonesian) | - |
+| [LICENSE.txt](LICENSE.txt) | Licence | - |
 
-## Sumber
+## Sources
 
-- [Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 116 Tahun 2026 tentang GAPEKA 2026 Jawa [perjalanan, urutan stasiun henti, jam datang dan berangkat]](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20116%20TAHUN%202026%20GAPEKA%20JAWA.pdf)
-- [© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]](https://www.openstreetmap.org/copyright)
-- [ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]](https://modahub.petakpeta.com)
+- [Directorate General of Railways: decree KP-DJKA 116/2026, GAPEKA 2026 Java (trips, stops, times)](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20116%20TAHUN%202026%20GAPEKA%20JAWA.pdf)
+- [© OpenStreetMap contributors, ODbL 1.0 (tracks, stations, entrances)](https://www.openstreetmap.org/copyright)
+- [ModaHub by PetakPeta (compiler of this feed; estimates where noted)](https://modahub.petakpeta.com)

@@ -1,19 +1,18 @@
-# KA Sumatera
+# Sumatra trains
 
+Data version `modahub-20261222-c935d17b`, valid 1 December 2026 to 31 December 2027. [Download the zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-sumatera.zip) or go back to [all feeds](../../README.md).
 
-Versi data `modahub-20261222-c935d17b`, berlaku 1 Desember 2026 sampai 31 Desember 2027. [Unduh zip](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest/download/ka-sumatera.zip) atau kembali ke [daftar semua feed](../../README.md).
-
-## Ringkasan
+## Summary
 
 - Operator: PT Kereta Api Indonesia (Persero), PT Railink
-- 16 rute dan 108 stasiun yang melayani naik-turun
-- 110 perjalanan pada hari kerja dan 110 pada hari Minggu, dihitung satu arah
-- 15 perjalanan fakultatif tersimpan tanpa hari aktif, jadi tidak dihitung di tabel rute. Karena itu ada rute dengan angka 0.
-- Data tarif: tidak ada
+- 16 routes and 108 stations open to passengers
+- 110 one-way trips on weekdays and 110 on Sundays
+- 15 optional (fakultatif) trips are stored with no active days and are not counted in the route table, so some routes show 0
+- Fares included: no
 
-## Rute
+## Routes
 
-| Rute | Stasiun ujung | Perjalanan hari kerja | Perjalanan Minggu |
+| Route | End stations | Weekday trips | Sunday trips |
 |---|---|--:|--:|
 | Amir Hamzah: Binjai – Besitang | Besitang – Binjai | 0 | 0 |
 | Bukit Serelo: Kertapati – Lubuklinggau | Kertapati – Lubuklinggau | 2 | 2 |
@@ -32,26 +31,26 @@ Versi data `modahub-20261222-c935d17b`, berlaku 1 Desember 2026 sampai 31 Desemb
 | Sri Lelawangsa: Sri Lelawangsa (Medan – Lubuk Pakam) | Lubuk Pakam – Medan | 4 | 4 |
 | Sribilah Utama: Medan – Rantau Prapat | Medan – Rantau Prapat | 6 | 6 |
 
-## Isi berkas
+## Files
 
-| Berkas | Isi | Baris data |
+| File | Contents | Rows |
 |---|---|--:|
-| [agency.txt](agency.txt) | Operator | 2 |
-| [stops.txt](stops.txt) | Stasiun, peron, dan pintu masuk beserta koordinat | 108 |
-| [routes.txt](routes.txt) | Daftar lintas atau nama KA | 16 |
-| [trips.txt](trips.txt) | Setiap perjalanan kereta | 125 |
-| [stop_times.txt](stop_times.txt) | Jam datang dan berangkat di tiap stasiun | 1.029 |
-| [calendar.txt](calendar.txt) | Hari operasi | 2 |
-| [shapes.txt](shapes.txt) | Garis rel untuk digambar di peta | 53.179 |
-| [feed_info.txt](feed_info.txt) | Penerbit, masa berlaku, dan versi data | 1 |
-| [attributions.txt](attributions.txt) | Sumber data | 5 |
-| [README.txt](README.txt) | Catatan khusus feed ini | - |
-| [LICENSE.txt](LICENSE.txt) | Lisensi | - |
+| [agency.txt](agency.txt) | Operators | 2 |
+| [stops.txt](stops.txt) | Stations, platforms and entrances with coordinates | 108 |
+| [routes.txt](routes.txt) | Lines or named trains | 16 |
+| [trips.txt](trips.txt) | Every train trip | 125 |
+| [stop_times.txt](stop_times.txt) | Arrival and departure times at each station | 1,029 |
+| [calendar.txt](calendar.txt) | Operating days | 2 |
+| [shapes.txt](shapes.txt) | Track geometry for drawing on a map | 53,179 |
+| [feed_info.txt](feed_info.txt) | Publisher, validity dates and data version | 1 |
+| [attributions.txt](attributions.txt) | Data sources | 5 |
+| [README.txt](README.txt) | Notes on this feed (in Indonesian) | - |
+| [LICENSE.txt](LICENSE.txt) | Licence | - |
 
-## Sumber
+## Sources
 
-- [Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 117 Tahun 2026 tentang GAPEKA 2026 Sumatera Bagian Utara [perjalanan, urutan stasiun henti, jam datang dan berangkat]](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20117%20TAHUN%202026%20GAPEKA%20SUMBAGUT.pdf)
-- [Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 118 Tahun 2026 tentang GAPEKA 2026 Sumatera Bagian Barat [perjalanan, urutan stasiun henti, jam datang dan berangkat]](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20118%20TAHUN%202026%20GAPEKA%20SUMBAGBAR.pdf)
-- [Direktorat Jenderal Perkeretaapian Kemenhub: KP-DJKA 119 Tahun 2026 tentang GAPEKA 2026 Sumatera Bagian Selatan [perjalanan, urutan stasiun henti, jam datang dan berangkat]](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20119%20TAHUN%202026%20GAPEKA%20SUMBAGSEL.pdf)
-- [© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]](https://www.openstreetmap.org/copyright)
-- [ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]](https://modahub.petakpeta.com)
+- [Directorate General of Railways: decree KP-DJKA 117/2026, GAPEKA 2026 Northern Sumatra (trips, stops, times)](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20117%20TAHUN%202026%20GAPEKA%20SUMBAGUT.pdf)
+- [Directorate General of Railways: decree KP-DJKA 118/2026, GAPEKA 2026 Western Sumatra (trips, stops, times)](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20118%20TAHUN%202026%20GAPEKA%20SUMBAGBAR.pdf)
+- [Directorate General of Railways: decree KP-DJKA 119/2026, GAPEKA 2026 Southern Sumatra (trips, stops, times)](https://djka.kemenhub.go.id/uploads/202611/KP%20DJKA%20119%20TAHUN%202026%20GAPEKA%20SUMBAGSEL.pdf)
+- [© OpenStreetMap contributors, ODbL 1.0 (tracks, stations, entrances)](https://www.openstreetmap.org/copyright)
+- [ModaHub by PetakPeta (compiler of this feed; estimates where noted)](https://modahub.petakpeta.com)
