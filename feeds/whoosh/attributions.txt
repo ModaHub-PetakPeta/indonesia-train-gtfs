@@ -1,0 +1,5 @@
+attribution_id,route_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+A1,KCIC_WHOOSH,"PT KCIC: Jadwal Keberangkatan Whoosh (12 Maret 2026) [jam tiap kereta, stasiun henti, hari operasi; masih terpasang 25 Des 2026]",0,1,0,https://kcic.co.id/proyek/tiketwhoosh/
+A4,KCIC_WHOOSH,PT KCIC: operator Whoosh [operator],1,0,0,https://kcic.co.id/
+OSM,,"© OpenStreetMap contributors (ODbL 1.0) [garis rel, posisi stasiun dan pintu masuk]",1,0,0,https://www.openstreetmap.org/copyright
+MODAHUB,,"ModaHub by PetakPeta, modahub.petakpeta.com [penyusun GTFS, ODbL 1.0]",1,0,0,https://modahub.petakpeta.com

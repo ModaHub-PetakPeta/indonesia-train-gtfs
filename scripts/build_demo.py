@@ -27,6 +27,7 @@ FEEDS = [
     ("lrt-jabodebek", "LRT Jabodebek", "jakarta", 2, 0),
     ("krl-jabodetabek", "KRL Commuter Line", "jakarta", 4, 0),
     ("ka-bandara-soekarno-hatta", "Soekarno-Hatta Airport Train", "jakarta", 4, 0),
+    ("whoosh", "Whoosh high-speed rail", "java", 8, 0),
     ("ka-jawa", "Java intercity and local", "java", 15, 0),
     ("ka-sumatera", "Sumatra trains", "sumatra", 15, 0),
     ("lrt-palembang", "LRT Palembang", "sumatra", 2, 0),

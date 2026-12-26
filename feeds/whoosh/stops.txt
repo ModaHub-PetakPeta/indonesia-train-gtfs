@@ -1,0 +1,5 @@
+stop_id,stop_name,stop_lat,stop_lon,location_type
+WHOOSH_HALIM,Stasiun Whoosh Halim,-6.24564,106.88449,0
+WHOOSH_KARAWANG,Stasiun Whoosh Karawang,-6.36468,107.21899,0
+WHOOSH_PADALARANG,Stasiun Whoosh Padalarang,-6.84242,107.49686,0
+WHOOSH_TEGALLUAR,Stasiun Whoosh Tegalluar Summarecon,-6.96381,107.7147,0

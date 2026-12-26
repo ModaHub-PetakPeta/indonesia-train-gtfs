@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email
+"ModaHub by PetakPeta - tidak resmi, bukan dari operator",https://modahub.petakpeta.com,id,20261001,20271231,modahub-20261225-fd4af313,team.petakpeta@gmail.com

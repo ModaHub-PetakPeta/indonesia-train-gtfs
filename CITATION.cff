@@ -6,8 +6,8 @@ authors:
   - name: "ModaHub by PetakPeta"
     website: "https://modahub.petakpeta.com"
     email: team.petakpeta@gmail.com
-version: "2026.12.25.1"
-date-released: 2026-12-25
+version: "2026.12.26"
+date-released: 2026-12-26
 license: ODbL-1.0
 url: "https://modahub.petakpeta.com"
 repository: "https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs"
