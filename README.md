@@ -1,5 +1,12 @@
 # Indonesia Train GTFS
 
+[![GTFS downloads and clones](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.unduhan&label=GTFS+downloads+and+clones&color=blue)](https://modahub.petakpeta.com/#pemakaian-judul)
+[![ModaHub downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.unduhSitus&label=ModaHub+downloads&color=blue)](https://modahub.petakpeta.com/#data)
+[![GitHub release downloads recorded](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.unduhGithub&label=GitHub+release+downloads+recorded&color=blue)](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases)
+[![GitHub clones recorded](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.salinGithub&label=GitHub+clones+recorded&color=blue)](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs)
+
+The total matches ModaHub and includes website GTFS downloads, recorded GitHub release downloads and recorded clones.
+
 Timetables, stations and track geometry for metro, light rail, commuter and airport trains in Greater Jakarta (Jabodetabek), Indonesia, in GTFS format. Compiled by [ModaHub by PetakPeta](https://modahub.petakpeta.com).
 
 
@@ -12,14 +19,6 @@ Timetables, stations and track geometry for metro, light rail, commuter and airp
 **Outside Greater Jakarta?** [Download other Indonesian rail feeds from ModaHub](https://modahub.petakpeta.com/#data), including Whoosh, Java, Sumatra, South Sulawesi and Palembang LRT.
 
 **Di luar Jabodetabek?** [Unduh GTFS wilayah lain di situs ModaHub](https://modahub.petakpeta.com/#data).
-
-## Download and clone counts
-
-[![ModaHub GTFS downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.unduhSitus&label=ModaHub+GTFS+downloads&color=blue)](https://modahub.petakpeta.com/#data)
-[![GitHub release downloads](https://img.shields.io/github/downloads/ModaHub-PetakPeta/indonesia-train-gtfs/total)](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases)
-[![GitHub clones recorded](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.salinGithub&label=GitHub+clones+recorded&color=blue)](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs)
-
-ModaHub downloads cover all GTFS feeds on the website. GitHub release downloads cover the assets in this repository, and recorded clone counts are collected daily. Badges refresh automatically as their sources and caches update.
 
 ## Feeds
 
