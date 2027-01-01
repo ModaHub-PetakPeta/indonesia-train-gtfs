@@ -59,8 +59,6 @@ ModaHub by PetakPeta collects and checks this data and shares it for free. If it
 
 ## How to use
 
-- **In an app or analysis:** download a zip from [Releases](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases/latest). OpenTripPlanner, QGIS and other GTFS tools can read it.
-- **To browse the data:** open [`feeds/`](feeds/). It holds the same files as the zips, readable on GitHub.
 - **For the newest data:** this repository is an archive from 1 January 2027 (timetable data from 29 December 2026) and may be updated as needed. To get changes as soon as they are out, go to [ModaHub](https://modahub.petakpeta.com/#data).
 
 **GitHub feed IDs.** Stop, trip and shape IDs start with `MH_GH_`. Reload each complete feed together or add the prefix to corresponding stored IDs. Route IDs and timetables are unchanged. A few station labels carry a trailing period. The GitHub archive has its own provenance markers, so coordinates and shape sampling can differ slightly from the website export.
