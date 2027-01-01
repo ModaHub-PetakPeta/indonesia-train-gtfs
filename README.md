@@ -13,6 +13,14 @@ Timetables, stations and track geometry for metro, light rail, commuter and airp
 
 **Di luar Jabodetabek?** [Unduh GTFS wilayah lain di situs ModaHub](https://modahub.petakpeta.com/#data).
 
+## Download and clone counts
+
+[![ModaHub GTFS downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.unduhSitus&label=ModaHub+GTFS+downloads&color=blue)](https://modahub.petakpeta.com/#data)
+[![GitHub release downloads](https://img.shields.io/github/downloads/ModaHub-PetakPeta/indonesia-train-gtfs/total)](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs/releases)
+[![GitHub clones recorded](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodahub.petakpeta.com%2Fangka-pemakaian.json&query=%24.salinGithub&label=GitHub+clones+recorded&color=blue)](https://github.com/ModaHub-PetakPeta/indonesia-train-gtfs)
+
+ModaHub downloads cover all GTFS feeds on the website. GitHub release downloads cover the assets in this repository, and recorded clone counts are collected daily. Badges refresh automatically as their sources and caches update.
+
 ## Feeds
 
 | Feed | Routes | Stations | Weekday trips | Sunday trips | Fares |
