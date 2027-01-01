@@ -1,0 +1,2 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+KAB_SHIA,ka_bandara_soetta,KA Bandara Soetta,Bogor/Manggarai – Bandara Soekarno-Hatta,2,1B4F9C,FFFFFF

@@ -1,0 +1,13 @@
+fare_id,price,currency_type,payment_method,transfers,agency_id
+fare_3k,3000,IDR,1,0,MRTJ
+fare_4k,4000,IDR,1,0,MRTJ
+fare_5k,5000,IDR,1,0,MRTJ
+fare_6k,6000,IDR,1,0,MRTJ
+fare_7k,7000,IDR,1,0,MRTJ
+fare_8k,8000,IDR,1,0,MRTJ
+fare_9k,9000,IDR,1,0,MRTJ
+fare_10k,10000,IDR,1,0,MRTJ
+fare_11k,11000,IDR,1,0,MRTJ
+fare_12k,12000,IDR,1,0,MRTJ
+fare_13k,13000,IDR,1,0,MRTJ
+fare_14k,14000,IDR,1,0,MRTJ

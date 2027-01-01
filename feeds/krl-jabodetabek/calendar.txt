@@ -1,0 +1,3 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+S_EVERYDAY,1,1,1,1,1,1,1,20261201,20271231
+S_WEEKDAY,1,1,1,1,1,0,0,20261201,20271231

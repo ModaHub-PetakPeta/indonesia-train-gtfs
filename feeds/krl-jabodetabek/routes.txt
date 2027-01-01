@@ -1,0 +1,7 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+R_BOGOR,KCI,BOG,Commuter Line Bogor,2,E3222B,FFFFFF
+R_NAMBO,KCI,NAM,Commuter Line Nambo,2,E3222B,FFFFFF
+R_CIKARANG,KCI,CIK,Commuter Line Cikarang,2,00B9E8,FFFFFF
+R_RANGKAS,KCI,RAN,Commuter Line Rangkasbitung,2,00A859,FFFFFF
+R_TANGERANG,KCI,TAN,Commuter Line Tangerang,2,8B4513,FFFFFF
+R_PRIOK,KCI,TP,Commuter Line Tanjung Priok,2,FF69B4,FFFFFF
